@@ -1,0 +1,18 @@
+# KiCad local / backups / transient
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+~*.lck
+*.lck
+fp-info-cache
+*.kicad_pro-bak
+*.bak
+# Local tools / generated output / logs
+/tools/
+/build/
+/diagnostics/
+/hardware/kicad/production/
+/hardware/kicad/output/
+__pycache__/
+.venv/

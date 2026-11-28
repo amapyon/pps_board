@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf -text
+*.zip -text
+*.png -text
+*.jpg -text
+*.bin -text
+*.elf -text
