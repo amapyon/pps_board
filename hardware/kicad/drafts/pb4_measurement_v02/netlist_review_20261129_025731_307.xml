@@ -1,0 +1,2148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Dropbox\my\circuit\pps_board\hardware\kicad\drafts\pb4_measurement_v02\pb4_measurement_review_v02.kicad_sch</source>
+    <date>2026-11-29T02:57:34</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>pps_board PB4 independent measurement review</title>
+        <company/>
+        <rev>PB4-draft-01</rev>
+        <date>2026-11-29</date>
+        <source>pb4_measurement_review_v02.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C201">
+      <value>1uF / 50V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b194f300-b9d0-4739-91e0-e12b9d717b25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>4.7uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fb4be93-9f1b-4381-bf9e-841dc57ab471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>10uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8193dfa8-a7d4-4d6a-b9e6-6d991c62869b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100nF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25a53d10-2dea-42f7-ae44-9e7a135d6ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C401">
+      <value>100nF / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Place close to VS/GND</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Place close to VS/GND</field>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ede2c72-6d39-410e-87e5-e041ecd4ba90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C402">
+      <value>100nF / 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Differential filter, X7R; verify leakage and effective capacitance</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Differential filter, X7R; verify leakage and effective capacitance</field>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af9e2043-2569-456e-854d-46e578348404</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C403">
+      <value>10nF / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>ADC RC filter; sampling time TBD</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">ADC RC filter; sampling time TBD</field>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a64c847-2b36-4d71-8361-f5f6d50006f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C404">
+      <value>10nF / 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>ADC RC filter; sampling time TBD</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">ADC RC filter; sampling time TBD</field>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7470bad-4437-4dfa-a5a4-5874bb05d6b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D203">
+      <value>TVS TBD / DNP</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50ef8836-e95c-41f0-be75-808489077de5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D301">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12c62457-027d-4dfb-88e8-97e3aac88335</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D302">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32f81569-6d9f-4eef-84b9-73026452a2b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D303">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34f01ece-c388-4781-beb9-8ecda42a9fd0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D304">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26ae5f35-abf2-43f2-9512-081e908d926c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D305">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c481d94e-add2-41a0-ac09-5d4867f95771</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D306">
+      <value>ESD TBD / DNP</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <description>SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description">SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate</field>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>224e703a-e47d-4df3-9361-bf81ea1237ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F201">
+      <value>SMD1206P010TF</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PPTC" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bceb96d-714d-47db-ae5a-4d1f49d3e97a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB4105-GF-A / PD</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <description>connector candidate; J1 D+/D-/SBU NC; shell GND</description>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">connector candidate; J1 D+/D-/SBU NC; shell GND</field>
+      </fields>
+      <libsource lib="PB3Review" part="USB4105_16P" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d312046e-1cb9-4c43-b2ac-5a6b85a42cf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>USB4105-GF-A / PC</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <description>connector candidate; both orientations tied at connector; shell GND</description>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">connector candidate; both orientations tied at connector; shell GND</field>
+      </fields>
+      <libsource lib="PB3Review" part="USB4105_16P" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5866ea4d-0c05-4478-bcb3-1f00f5e2bd65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J201">
+      <value>EXT PRE-REG</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PWR_EXT_3" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa864b8-882f-47c7-92ac-7e7740837c3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>SDI / VREF OPT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>header candidate; do not connect debugger power</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">header candidate; do not connect debugger power</field>
+      </fields>
+      <libsource lib="PB3Review" part="SDI_4" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75efb02f-59ce-431e-8807-133e13d2f0c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J401">
+      <value>I_IN / I_OUT</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <description>DNP terminal footprint candidate; user install; 3A target, PCB and terminal rating TBD</description>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP terminal footprint candidate; user install; 3A target, PCB and terminal rating TBD</field>
+      </fields>
+      <libsource lib="PB4Review" part="CURRENT_2" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d80ae225-af27-4b16-a98e-d15837e8e08c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J402">
+      <value>EXT SHUNT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <description>Sense only; no load current; connector DNP</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Sense only; no load current; connector DNP</field>
+      </fields>
+      <libsource lib="PB4Review" part="EXT_SHUNT_2" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cda6c5bb-46f7-42d5-8c7c-707263cb5a6c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J403">
+      <value>V_SENSE / GND / ALERT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <description>DNP; independent voltage input; ALERT open drain, 3V3 only</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP; independent voltage input; ALERT open drain, 3V3 only</field>
+      </fields>
+      <libsource lib="PB4Review" part="SENSE_3" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d5002b5-3b32-4865-bd5b-2f7e08310ddd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP301">
+      <value>PD / MCU / PC</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <description>row PD 1/2; MCU 3/4; PC 5/6; two vertical jumpers; no mixing</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">row PD 1/2; MCU 3/4; PC 5/6; two vertical jumpers; no mixing</field>
+      </fields>
+      <libsource lib="PB3Review" part="CC_SELECT_2x3" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>201b1473-1a30-4656-a299-b78c2ad4485d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP401">
+      <value>SHUNT SELECT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <description>DNP; INT 1-3 2-4; EXT 3-5 4-6; remove all four links</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP; INT 1-3 2-4; EXT 3-5 4-6; remove all four links</field>
+      </fields>
+      <libsource lib="PB4Review" part="SHUNT_SELECT_2x3" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d975e4bf-58e9-4494-8050-f92457726b4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>0R / REMOVE FOR EXT</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bfaeea6-c340-4f52-a878-7c9dd1fd44f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>5.1k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Rd candidate; verify effective termination with MCU powered/unpowered</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Rd candidate; verify effective termination with MCU powered/unpowered</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d5c9a49-d865-4325-8433-a494ec20bc8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>5.1k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Rd candidate; verify effective termination with MCU powered/unpowered</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Rd candidate; verify effective termination with MCU powered/unpowered</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e19bc07e-9c9b-468b-b4bf-f916d522c493</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>5.1k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Rd candidate; verify effective termination with MCU powered/unpowered</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Rd candidate; verify effective termination with MCU powered/unpowered</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a7d089e-57b0-4fd3-8ffa-981c0c41276a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>5.1k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Rd candidate; verify effective termination with MCU powered/unpowered</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Rd candidate; verify effective termination with MCU powered/unpowered</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36e1fc28-6eb8-49ee-bbff-440b76407cdc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>0R / PD</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>exclusive selection; remove all 0R before jumpers</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">exclusive selection; remove all 0R before jumpers</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9bec6e04-33b6-4cf1-8d44-fdce078b9971</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>0R / PD</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>exclusive selection; remove all 0R before jumpers</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">exclusive selection; remove all 0R before jumpers</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d59ee40d-76f8-46d9-9c25-8dafec47f0ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R307">
+      <value>0R / PC</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>exclusive selection; remove all 0R before jumpers</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">exclusive selection; remove all 0R before jumpers</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e71ad47-7a57-471e-9237-3b8599f12d0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R308">
+      <value>0R / PC</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>exclusive selection; remove all 0R before jumpers</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">exclusive selection; remove all 0R before jumpers</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e1bb470-dfcd-4346-89a4-3f973a66782e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R309">
+      <value>0R / DM tune</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>series tuning pad 0R candidate; review 22-27R only if needed</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">series tuning pad 0R candidate; review 22-27R only if needed</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31e7f518-2b93-419c-acd4-73db89ac6361</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R310">
+      <value>0R / DP tune</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>series tuning pad 0R candidate; review 22-27R only if needed</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">series tuning pad 0R candidate; review 22-27R only if needed</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8ec61b5-bca0-4901-ab47-302aa7fbca8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R311">
+      <value>4.7k / BOOT</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>candidate based on reference board</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">candidate based on reference board</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1aa7650-cfbb-460e-843d-353200b2af7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R312">
+      <value>0R / VREF OPT</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>only fit after debugger reference-only condition proven; never supply 3V3</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">only fit after debugger reference-only condition proven; never supply 3V3</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdacc3c8-9854-4809-b367-77a3fc803989</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R401">
+      <value>10mR / 2W / 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <description>FMF25FPJR010-LH candidate; Kelvin from resistor pads; 3A target only</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">FMF25FPJR010-LH candidate; Kelvin from resistor pads; 3A target only</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e2d91c1-cee1-401c-aa1b-c805158a8d32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R402">
+      <value>0R / INT+</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Internal Kelvin sense; fit candidate</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Internal Kelvin sense; fit candidate</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>877088ec-335d-4a5d-8b2d-b2a297bb1c05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R403">
+      <value>0R / INT-</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Internal Kelvin sense; fit candidate</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Internal Kelvin sense; fit candidate</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23b08560-14c1-4dbd-8c52-a7ed8af6cc90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R404">
+      <value>0R / EXT+</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>DNP; exclusive with internal links</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP; exclusive with internal links</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eebb560c-a9c1-4e58-b2e6-282382adfc82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R405">
+      <value>0R / EXT-</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>DNP; exclusive with internal links</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP; exclusive with internal links</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bb61ac9-f8a7-421d-923c-2625a0121436</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R406">
+      <value>10R / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Matched series input filter; Kelvin routing</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Matched series input filter; Kelvin routing</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72676b26-2b0d-4392-a152-018c49aa9c73</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R407">
+      <value>10R / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Matched series input filter; Kelvin routing</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Matched series input filter; Kelvin routing</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce28fc9a-0877-4f95-9f81-a8090f42b1eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R408">
+      <value>4.7k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>3.3V pull-up; external pins must not drive high when board off</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3V pull-up; external pins must not drive high when board off</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0b90354-0283-48a1-b66a-6c634c49871f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R409">
+      <value>4.7k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>3.3V pull-up; external pins must not drive high when board off</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3V pull-up; external pins must not drive high when board off</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68d33608-1b15-4b7a-95c9-b1e113d70e8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R410">
+      <value>4.7k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>3.3V pull-up; external pins must not drive high when board off</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">3.3V pull-up; external pins must not drive high when board off</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e46cded-f51f-4e9e-a519-74df7376c74e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R411">
+      <value>100k / 1% / DNP</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>DNP by default: unpowered ADC injection unresolved; no direct voltage monitoring yet</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP by default: unpowered ADC injection unresolved; no direct voltage monitoring yet</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8949c60e-143b-4e46-9839-1388f90ae2fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R412">
+      <value>12k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Divider bottom; ADC held near GND while top DNP</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Divider bottom; ADC held near GND while top DNP</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96014200-cefa-4cf1-88f3-999dc3ad5896</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R413">
+      <value>100k / 1% / DNP</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>DNP by default: unpowered ADC injection unresolved; no direct voltage monitoring yet</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">DNP by default: unpowered ADC injection unresolved; no direct voltage monitoring yet</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69291aa1-88c1-4239-9715-9821b60fac11</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R414">
+      <value>12k / 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Divider bottom; ADC held near GND while top DNP</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Divider bottom; ADC held near GND while top DNP</field>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f43289ef-8396-4d9f-bba9-de45360c0f96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW201">
+      <value>RESET / NO</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="RESET_NO" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e87afd64-d370-41ac-b45b-7f1c1af11968</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW301">
+      <value>BOOT / NO</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <description>hold for power-on ISP; verify WCH bootloader</description>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description">hold for power-on ISP; verify WCH bootloader</field>
+      </fields>
+      <libsource lib="PB2Review" part="RESET_NO" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1849c2b-e9dd-488e-8450-1b562c0bfba3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>CH32X035C8T6</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <datasheet>https://akizukidenshi.com/goodsaffix/CH32X035.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://akizukidenshi.com/goodsaffix/CH32X035.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB1Review" part="CH32X035C8T6" description="LQFP48 review symbol; pin numbering checked against WCH"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c032cb28-932d-458d-a515-9d3faba2c30a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U201">
+      <value>TPS70933DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps709.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TPS70933DBVR" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e6e298e-5a46-44f5-8ba0-b62201bf79e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U401">
+      <value>INA226AIDGSR</value>
+      <footprint>Package_SO:TSSOP-10_3x3mm_P0.5mm</footprint>
+      <description>0x40; independent bus sense; common-mode 0-20V target</description>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">0x40; independent bus sense; common-mode 0-20V target</field>
+      </fields>
+      <libsource lib="PB4Review" part="INA226AIDGSR" description="Review-only symbol; see pin table"/>
+      <property name="Sheetname" value="pb4_measurement_review_v02"/>
+      <property name="Sheetfile" value="pb4_measurement_review_v02.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23c05b2a-a5da-49bf-97e4-2ab0f40c48d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PB1Review" part="CH32X035C8T6">
+      <description>LQFP48 review symbol; pin numbering checked against WCH</description>
+      <docs>https://akizukidenshi.com/goodsaffix/CH32X035.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CH32X035C8T6</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://akizukidenshi.com/goodsaffix/CH32X035.pdf</field>
+        <field name="Description">LQFP48 review symbol; pin numbering checked against WCH</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PA15" type="bidirectional"/>
+        <pin num="2" name="PA16" type="bidirectional"/>
+        <pin num="3" name="PA17" type="bidirectional"/>
+        <pin num="4" name="PA18" type="bidirectional"/>
+        <pin num="5" name="PA19" type="bidirectional"/>
+        <pin num="6" name="PA20" type="bidirectional"/>
+        <pin num="7" name="PA21" type="bidirectional"/>
+        <pin num="8" name="PA22" type="bidirectional"/>
+        <pin num="9" name="PA23" type="bidirectional"/>
+        <pin num="10" name="PA0" type="bidirectional"/>
+        <pin num="11" name="PA1" type="bidirectional"/>
+        <pin num="12" name="PA2" type="bidirectional"/>
+        <pin num="13" name="PA3" type="bidirectional"/>
+        <pin num="14" name="PA4" type="bidirectional"/>
+        <pin num="15" name="PA5" type="bidirectional"/>
+        <pin num="16" name="PA6" type="bidirectional"/>
+        <pin num="17" name="PA7" type="bidirectional"/>
+        <pin num="18" name="PC6" type="bidirectional"/>
+        <pin num="19" name="PC7" type="bidirectional"/>
+        <pin num="20" name="PB0" type="bidirectional"/>
+        <pin num="21" name="PB1" type="bidirectional"/>
+        <pin num="22" name="PB2" type="bidirectional"/>
+        <pin num="23" name="PB3" type="bidirectional"/>
+        <pin num="24" name="PB4" type="bidirectional"/>
+        <pin num="25" name="PB5" type="bidirectional"/>
+        <pin num="26" name="PB6" type="bidirectional"/>
+        <pin num="27" name="PB7" type="bidirectional"/>
+        <pin num="28" name="PB8" type="bidirectional"/>
+        <pin num="29" name="PB9" type="bidirectional"/>
+        <pin num="30" name="PB10" type="bidirectional"/>
+        <pin num="31" name="PB11" type="bidirectional"/>
+        <pin num="32" name="PC16/PC11" type="bidirectional"/>
+        <pin num="33" name="PC17/PC10" type="bidirectional"/>
+        <pin num="34" name="PC18" type="bidirectional"/>
+        <pin num="35" name="PB12" type="bidirectional"/>
+        <pin num="36" name="PB13" type="bidirectional"/>
+        <pin num="37" name="PC19" type="bidirectional"/>
+        <pin num="38" name="PC14" type="bidirectional"/>
+        <pin num="39" name="PC15" type="bidirectional"/>
+        <pin num="40" name="PA8" type="bidirectional"/>
+        <pin num="41" name="PA9" type="bidirectional"/>
+        <pin num="42" name="PA10" type="bidirectional"/>
+        <pin num="43" name="PA11" type="bidirectional"/>
+        <pin num="44" name="PA12" type="bidirectional"/>
+        <pin num="45" name="PA13" type="bidirectional"/>
+        <pin num="46" name="PA14" type="bidirectional"/>
+        <pin num="47" name="GND" type="power_in"/>
+        <pin num="48" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="C">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PPTC">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">PPTC</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PWR_EXT_3">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PWR_EXT_3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="PREIN" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="R">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="RESET_NO">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">RESET_NO</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TPS70933DBVR">
+      <description>Review-only symbol</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps709.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS70933DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TVS_unidirectional">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS_unidirectional</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB3Review" part="CC_SELECT_2x3">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">CC_SELECT_2x3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PD1" type="passive"/>
+        <pin num="2" name="PD2" type="passive"/>
+        <pin num="3" name="MCU1" type="passive"/>
+        <pin num="4" name="MCU2" type="passive"/>
+        <pin num="5" name="PC1" type="passive"/>
+        <pin num="6" name="PC2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB3Review" part="SDI_4">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SDI_4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="DIO" type="passive"/>
+        <pin num="3" name="DCK" type="passive"/>
+        <pin num="4" name="VREF_OPT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB3Review" part="USB4105_16P">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4105_16P</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP1" type="passive"/>
+        <pin num="A7" name="DM1" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP2" type="passive"/>
+        <pin num="B7" name="DM2" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB4Review" part="CURRENT_2">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CURRENT_2</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="I_IN" type="passive"/>
+        <pin num="2" name="I_OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB4Review" part="EXT_SHUNT_2">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">EXT_SHUNT_2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="EXT+" type="passive"/>
+        <pin num="2" name="EXT-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB4Review" part="INA226AIDGSR">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">INA226AIDGSR</field>
+        <field name="Footprint">Package_SO:TSSOP-10_3x3mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="input"/>
+        <pin num="2" name="A0" type="input"/>
+        <pin num="3" name="ALERT" type="open_collector"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+        <pin num="5" name="SCL" type="input"/>
+        <pin num="6" name="VS" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="VBUS" type="input"/>
+        <pin num="9" name="IN-" type="input"/>
+        <pin num="10" name="IN+" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB4Review" part="SENSE_3">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SENSE_3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="V_SENSE" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ALERT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB4Review" part="SHUNT_SELECT_2x3">
+      <description>Review-only symbol; see pin table</description>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SHUNT_SELECT_2x3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol; see pin table</field>
+      </fields>
+      <pins>
+        <pin num="1" name="INT+" type="passive"/>
+        <pin num="2" name="INT-" type="passive"/>
+        <pin num="3" name="SEL+" type="passive"/>
+        <pin num="4" name="SEL-" type="passive"/>
+        <pin num="5" name="EXT+" type="passive"/>
+        <pin num="6" name="EXT-" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PB1Review">
+      <uri>${KIPRJMOD}/PB1Review.kicad_sym</uri>
+    </library>
+    <library logical="PB2Review">
+      <uri>${KIPRJMOD}/PB2Review.kicad_sym</uri>
+    </library>
+    <library logical="PB3Review">
+      <uri>${KIPRJMOD}/PB3Review.kicad_sym</uri>
+    </library>
+    <library logical="PB4Review">
+      <uri>${KIPRJMOD}/PB4Review.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C202" pin="1" pintype="passive"/>
+      <node ref="C204" pin="1" pintype="passive"/>
+      <node ref="C205" pin="1" pintype="passive"/>
+      <node ref="C401" pin="1" pintype="passive"/>
+      <node ref="R311" pin="1" pintype="passive"/>
+      <node ref="R312" pin="1" pintype="passive"/>
+      <node ref="R408" pin="1" pintype="passive"/>
+      <node ref="R409" pin="1" pintype="passive"/>
+      <node ref="R410" pin="1" pintype="passive"/>
+      <node ref="U101" pin="48" pinfunction="VDD_48" pintype="power_in"/>
+      <node ref="U201" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U401" pin="6" pinfunction="VS_6" pintype="power_in"/>
+    </net>
+    <net code="2" name="/ADC_J1_VBUS" class="Default">
+      <node ref="C403" pin="1" pintype="passive"/>
+      <node ref="R411" pin="2" pintype="passive"/>
+      <node ref="R412" pin="1" pintype="passive"/>
+      <node ref="U101" pin="10" pinfunction="PA0_10" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/ADC_J2_VBUS" class="Default">
+      <node ref="C404" pin="1" pintype="passive"/>
+      <node ref="R413" pin="2" pintype="passive"/>
+      <node ref="R414" pin="1" pintype="passive"/>
+      <node ref="U101" pin="11" pinfunction="PA1_11" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/BOOT_SW" class="Default">
+      <node ref="R311" pin="2" pintype="passive"/>
+      <node ref="SW301" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/CC1_PC" class="Default">
+      <node ref="D305" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="JP301" pin="5" pinfunction="PC1_5" pintype="passive"/>
+      <node ref="R303" pin="1" pintype="passive"/>
+      <node ref="R307" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/CC1_PD" class="Default">
+      <node ref="D303" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="JP301" pin="1" pinfunction="PD1_1" pintype="passive"/>
+      <node ref="R301" pin="1" pintype="passive"/>
+      <node ref="R305" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/CC2_PC" class="Default">
+      <node ref="D306" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="JP301" pin="6" pinfunction="PC2_6" pintype="passive"/>
+      <node ref="R304" pin="1" pintype="passive"/>
+      <node ref="R308" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CC2_PD" class="Default">
+      <node ref="D304" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="JP301" pin="2" pinfunction="PD2_2" pintype="passive"/>
+      <node ref="R302" pin="1" pintype="passive"/>
+      <node ref="R306" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/EXT_SHUNT_N" class="Default">
+      <node ref="J402" pin="2" pinfunction="EXT-_2" pintype="passive"/>
+      <node ref="JP401" pin="6" pinfunction="EXT-_6" pintype="passive"/>
+      <node ref="R405" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/EXT_SHUNT_P" class="Default">
+      <node ref="J402" pin="1" pinfunction="EXT+_1" pintype="passive"/>
+      <node ref="JP401" pin="5" pinfunction="EXT+_5" pintype="passive"/>
+      <node ref="R404" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="/GND" class="Default">
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C202" pin="2" pintype="passive"/>
+      <node ref="C204" pin="2" pintype="passive"/>
+      <node ref="C205" pin="2" pintype="passive"/>
+      <node ref="C401" pin="2" pintype="passive"/>
+      <node ref="C403" pin="2" pintype="passive"/>
+      <node ref="C404" pin="2" pintype="passive"/>
+      <node ref="D203" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D301" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D302" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D303" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D304" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D305" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D306" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J2" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J2" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J2" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J2" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J2" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J201" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J301" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J403" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R301" pin="2" pintype="passive"/>
+      <node ref="R302" pin="2" pintype="passive"/>
+      <node ref="R303" pin="2" pintype="passive"/>
+      <node ref="R304" pin="2" pintype="passive"/>
+      <node ref="R412" pin="2" pintype="passive"/>
+      <node ref="R414" pin="2" pintype="passive"/>
+      <node ref="SW201" pin="2" pintype="passive"/>
+      <node ref="U101" pin="47" pinfunction="GND_47" pintype="power_in"/>
+      <node ref="U201" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U401" pin="1" pinfunction="A1_1" pintype="input"/>
+      <node ref="U401" pin="2" pinfunction="A0_2" pintype="input"/>
+      <node ref="U401" pin="7" pinfunction="GND_7" pintype="power_in"/>
+    </net>
+    <net code="12" name="/GPIO_PA2" class="Default">
+      <node ref="U101" pin="12" pinfunction="PA2_12" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/GPIO_PA3" class="Default">
+      <node ref="U101" pin="13" pinfunction="PA3_13" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/GPIO_PA4" class="Default">
+      <node ref="U101" pin="14" pinfunction="PA4_14" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/GPIO_PA5" class="Default">
+      <node ref="U101" pin="15" pinfunction="PA5_15" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/GPIO_PA6" class="Default">
+      <node ref="U101" pin="16" pinfunction="PA6_16" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/GPIO_PA7" class="Default">
+      <node ref="U101" pin="17" pinfunction="PA7_17" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/GPIO_PA8" class="Default">
+      <node ref="U101" pin="40" pinfunction="PA8_40" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/GPIO_PA9" class="Default">
+      <node ref="U101" pin="41" pinfunction="PA9_41" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/GPIO_PA12" class="Default">
+      <node ref="U101" pin="44" pinfunction="PA12_44" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/GPIO_PA13" class="Default">
+      <node ref="U101" pin="45" pinfunction="PA13_45" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/GPIO_PA14" class="Default">
+      <node ref="U101" pin="46" pinfunction="PA14_46" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/GPIO_PA15" class="Default">
+      <node ref="U101" pin="1" pinfunction="PA15_1" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/GPIO_PA16" class="Default">
+      <node ref="U101" pin="2" pinfunction="PA16_2" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/GPIO_PA17" class="Default">
+      <node ref="U101" pin="3" pinfunction="PA17_3" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/GPIO_PA18" class="Default">
+      <node ref="U101" pin="4" pinfunction="PA18_4" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/GPIO_PA19" class="Default">
+      <node ref="U101" pin="5" pinfunction="PA19_5" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/GPIO_PA20" class="Default">
+      <node ref="U101" pin="6" pinfunction="PA20_6" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/GPIO_PA21_RST" class="Default">
+      <node ref="U101" pin="7" pinfunction="PA21_7" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/GPIO_PA22" class="Default">
+      <node ref="U101" pin="8" pinfunction="PA22_8" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/GPIO_PA23" class="Default">
+      <node ref="U101" pin="9" pinfunction="PA23_9" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/GPIO_PB0" class="Default">
+      <node ref="U101" pin="20" pinfunction="PB0_20" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/GPIO_PB1" class="Default">
+      <node ref="U101" pin="21" pinfunction="PB1_21" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/GPIO_PB2" class="Default">
+      <node ref="U101" pin="22" pinfunction="PB2_22" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/GPIO_PB3" class="Default">
+      <node ref="U101" pin="23" pinfunction="PB3_23" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/GPIO_PB4" class="Default">
+      <node ref="U101" pin="24" pinfunction="PB4_24" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/GPIO_PB5" class="Default">
+      <node ref="U101" pin="25" pinfunction="PB5_25" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="/GPIO_PB6" class="Default">
+      <node ref="U101" pin="26" pinfunction="PB6_26" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/GPIO_PB7" class="Default">
+      <node ref="U101" pin="27" pinfunction="PB7_27" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="/GPIO_PB8" class="Default">
+      <node ref="U101" pin="28" pinfunction="PB8_28" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="/GPIO_PB9" class="Default">
+      <node ref="U101" pin="29" pinfunction="PB9_29" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="/GPIO_PB10" class="Default">
+      <node ref="U101" pin="30" pinfunction="PB10_30" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/GPIO_PB11" class="Default">
+      <node ref="U101" pin="31" pinfunction="PB11_31" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="/GPIO_PB12" class="Default">
+      <node ref="U101" pin="35" pinfunction="PB12_35" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/GPIO_PC6" class="Default">
+      <node ref="U101" pin="18" pinfunction="PC6_18" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/GPIO_PC7" class="Default">
+      <node ref="U101" pin="19" pinfunction="PC7_19" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="/I2C_SCL" class="Default">
+      <node ref="R408" pin="2" pintype="passive"/>
+      <node ref="U101" pin="42" pinfunction="PA10_42" pintype="bidirectional"/>
+      <node ref="U401" pin="5" pinfunction="SCL_5" pintype="input"/>
+    </net>
+    <net code="48" name="/I2C_SDA" class="Default">
+      <node ref="R409" pin="2" pintype="passive"/>
+      <node ref="U101" pin="43" pinfunction="PA11_43" pintype="bidirectional"/>
+      <node ref="U401" pin="4" pinfunction="SDA_4" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="/INA_ALERT" class="Default">
+      <node ref="J403" pin="3" pinfunction="ALERT_3" pintype="passive"/>
+      <node ref="R410" pin="2" pintype="passive"/>
+      <node ref="U101" pin="36" pinfunction="PB13_36" pintype="bidirectional"/>
+      <node ref="U401" pin="3" pinfunction="ALERT_3" pintype="open_collector"/>
+    </net>
+    <net code="50" name="/INA_IN_N" class="Default">
+      <node ref="C402" pin="2" pintype="passive"/>
+      <node ref="R407" pin="2" pintype="passive"/>
+      <node ref="U401" pin="9" pinfunction="IN-_9" pintype="input"/>
+    </net>
+    <net code="51" name="/INA_IN_P" class="Default">
+      <node ref="C402" pin="1" pintype="passive"/>
+      <node ref="R406" pin="2" pintype="passive"/>
+      <node ref="U401" pin="10" pinfunction="IN+_10" pintype="input"/>
+    </net>
+    <net code="52" name="/I_IN" class="Default">
+      <node ref="J401" pin="1" pinfunction="I_IN_1" pintype="passive"/>
+      <node ref="JP401" pin="1" pinfunction="INT+_1" pintype="passive"/>
+      <node ref="R401" pin="1" pintype="passive"/>
+      <node ref="R402" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="/I_OUT" class="Default">
+      <node ref="J401" pin="2" pinfunction="I_OUT_2" pintype="passive"/>
+      <node ref="JP401" pin="2" pinfunction="INT-_2" pintype="passive"/>
+      <node ref="R401" pin="2" pintype="passive"/>
+      <node ref="R403" pin="1" pintype="passive"/>
+    </net>
+    <net code="54" name="/J2_DM" class="Default">
+      <node ref="D301" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="A7" pinfunction="DM1_A7" pintype="passive"/>
+      <node ref="J2" pin="B7" pinfunction="DM2_B7" pintype="passive"/>
+      <node ref="R309" pin="1" pintype="passive"/>
+    </net>
+    <net code="55" name="/J2_DP" class="Default">
+      <node ref="D302" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="A6" pinfunction="DP1_A6" pintype="passive"/>
+      <node ref="J2" pin="B6" pinfunction="DP2_B6" pintype="passive"/>
+      <node ref="R310" pin="1" pintype="passive"/>
+    </net>
+    <net code="56" name="/LDO_EN" class="Default">
+      <node ref="SW201" pin="1" pintype="passive"/>
+      <node ref="U201" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="57" name="/PC_VBUS" class="Default">
+      <node ref="J2" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J2" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J2" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J2" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="J201" pin="1" pinfunction="VBUS_1" pintype="passive"/>
+      <node ref="R201" pin="1" pintype="passive"/>
+      <node ref="R413" pin="1" pintype="passive"/>
+    </net>
+    <net code="58" name="/PD_CC1" class="Default">
+      <node ref="JP301" pin="3" pinfunction="MCU1_3" pintype="passive"/>
+      <node ref="R305" pin="2" pintype="passive"/>
+      <node ref="R307" pin="2" pintype="passive"/>
+      <node ref="U101" pin="38" pinfunction="PC14_38" pintype="bidirectional"/>
+    </net>
+    <net code="59" name="/PD_CC2" class="Default">
+      <node ref="JP301" pin="4" pinfunction="MCU2_4" pintype="passive"/>
+      <node ref="R306" pin="2" pintype="passive"/>
+      <node ref="R308" pin="2" pintype="passive"/>
+      <node ref="U101" pin="39" pinfunction="PC15_39" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="/PD_VBUS" class="Default">
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="R411" pin="1" pintype="passive"/>
+    </net>
+    <net code="61" name="/PREIN" class="Default">
+      <node ref="F201" pin="1" pintype="passive"/>
+      <node ref="J201" pin="2" pinfunction="PREIN_2" pintype="passive"/>
+      <node ref="R201" pin="2" pintype="passive"/>
+    </net>
+    <net code="62" name="/REG_IN" class="Default">
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="D203" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F201" pin="2" pintype="passive"/>
+      <node ref="U201" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="63" name="/SDI_DCK" class="Default">
+      <node ref="J301" pin="3" pinfunction="DCK_3" pintype="passive"/>
+      <node ref="U101" pin="37" pinfunction="PC19_37" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="/SDI_DIO" class="Default">
+      <node ref="J301" pin="2" pinfunction="DIO_2" pintype="passive"/>
+      <node ref="U101" pin="34" pinfunction="PC18_34" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="/SDI_VREF_OPT" class="Default">
+      <node ref="J301" pin="4" pinfunction="VREF_OPT_4" pintype="passive"/>
+      <node ref="R312" pin="2" pintype="passive"/>
+    </net>
+    <net code="66" name="/SHUNT_SEL_N" class="Default">
+      <node ref="JP401" pin="4" pinfunction="SEL-_4" pintype="passive"/>
+      <node ref="R403" pin="2" pintype="passive"/>
+      <node ref="R405" pin="2" pintype="passive"/>
+      <node ref="R407" pin="1" pintype="passive"/>
+    </net>
+    <net code="67" name="/SHUNT_SEL_P" class="Default">
+      <node ref="JP401" pin="3" pinfunction="SEL+_3" pintype="passive"/>
+      <node ref="R402" pin="2" pintype="passive"/>
+      <node ref="R404" pin="2" pintype="passive"/>
+      <node ref="R406" pin="1" pintype="passive"/>
+    </net>
+    <net code="68" name="/USB_DM" class="Default">
+      <node ref="R309" pin="2" pintype="passive"/>
+      <node ref="U101" pin="32" pinfunction="PC16/PC11_32" pintype="bidirectional"/>
+    </net>
+    <net code="69" name="/USB_DP" class="Default">
+      <node ref="R310" pin="2" pintype="passive"/>
+      <node ref="SW301" pin="2" pintype="passive"/>
+      <node ref="U101" pin="33" pinfunction="PC17/PC10_33" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="/V_SENSE" class="Default">
+      <node ref="J403" pin="1" pinfunction="V_SENSE_1" pintype="passive"/>
+      <node ref="U401" pin="8" pinfunction="VBUS_8" pintype="input"/>
+    </net>
+    <net code="71" name="unconnected-(J1-DM1-PadA7)" class="Default">
+      <node ref="J1" pin="A7" pinfunction="DM1_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J1-DM2-PadB7)" class="Default">
+      <node ref="J1" pin="B7" pinfunction="DM2_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J1-DP1-PadA6)" class="Default">
+      <node ref="J1" pin="A6" pinfunction="DP1_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(J1-DP2-PadB6)" class="Default">
+      <node ref="J1" pin="B6" pinfunction="DP2_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J2-SBU1-PadA8)" class="Default">
+      <node ref="J2" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J2-SBU2-PadB8)" class="Default">
+      <node ref="J2" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U201-NC-Pad4)" class="Default">
+      <node ref="U201" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

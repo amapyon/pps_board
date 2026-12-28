@@ -1,0 +1,16 @@
+﻿Ref,Value,Footprint_candidate,LCSC,Mount,Status
+R201,0R / REMOVE FOR EXT,Resistor_SMD:R_0603_1608Metric,,FIT,proposed selector
+F201,SMD1206P010TF,Fuse:Fuse_1206_3216Metric,C492007,FIT,candidate
+U201,AP7375-33W5-7,Package_TO_SOT_SMD:SOT-23-5,C5588118,FIT,selected architecture IC
+J201,EXT PRE-REG / DNP,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,DNP,proposal
+C201,1uF / 50V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT,proposal
+C202,10uF / 16V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT,proposal
+R202,191k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT,proposal
+R203,10k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT,proposal
+C203,100nF / 50V,Capacitor_SMD:C_0603_1608Metric,,FIT,proposal
+U202,TPS3701DDCR,Package_TO_SOT_SMD:SOT-23-6,C132788 (LCSC only verified),FIT,OVP candidate
+R204,10k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT,proposal
+R205,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT,proposal
+D201,PMEG4030ER,Diode_SMD:Nexperia_CFP3_SOD-123W,,FIT (review only),candidate; not approved
+D202,PMEG4030ER,Diode_SMD:Nexperia_CFP3_SOD-123W,,FIT (review only),candidate; not approved
+D203,SMAJ22A,Diode_SMD:D_SMA,C283896,FIT (review only),candidate; not approved

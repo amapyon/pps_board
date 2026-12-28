@@ -1,0 +1,9 @@
+# PB8-02 v04 — provisional clearance candidate
+
+Based on actual Windows v03 board from the 2026-11-29 21:05 run. No component moves, no routing, no schematic/BOM/pin changes. 20.32 x 81.28 mm, row pitch 17.78 mm. This package includes the candidate board and project files, not a new placement search.
+
+Changes: project minimum copper-to-edge 0.40 mm (was default 0.50); hole clearance stays 0.25 mm. J1/J2 A1/B12 and A12/B1 duplicated GND lands: local y -3.68 to -3.73 mm, 0.60 x 1.15 to 0.60 x 1.05 mm, same roundrect radius, far edge fixed. NPTH, VBUS, signals, shell, component placement and nets unchanged. Nominal analytic clearance 0.194403 to 0.291877 mm. GCT B4 recommended land is 0.60 x 1.15 mm; this deliberate board-local change is NOT manufacturer-approved; paste and mask also shrink. Verify solder joint/heel, mechanical tolerance and PCBA DFM; resolve into reviewed project-local library and synchronized schematic footprint assignment before fabrication. Do not update PCB from libraries before resolving local edits. Library mismatch warning may appear. No DRC exclusion or hole clearance relaxation. Board-edge fabrication assumption: routed outline, verify tolerance and panelization.
+
+Run Build-PB8-02.ps1 as prior kits, source v09 logfix ZIP and exact original v03 PCB must exist. New unique output and logs under pps_board. DRC report plus summary JSON; gate rejects non-routing errors and any targeted violations. Unconnected items and warnings still require review. No fabrication/power-up/Git action. No local KiCad or Windows execution here. Other placement improvements deferred to isolate clearance changes.
+
+References: GCT https://gct.co/files/drawings/usb4105.pdf B4 2023-12-18 sheet 1; JLCPCB https://jlcpcb.com/capabilities/Capabilities (routed edge 0.20 mm, regular tolerance +/-0.20 mm). See provenance.json. All non-project/non-PCB files match v09 source byte-for-byte. Original v03 untouched.

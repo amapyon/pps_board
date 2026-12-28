@@ -1,0 +1,69 @@
+ERC report (2026-11-28T20:30:48, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(195.58 mm, 50.80 mm): Symbol U201 Pin 1 [VIN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(195.58 mm, 60.96 mm): Symbol U201 Pin 2 [GND, Power input, Line]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(48.26 mm, 43.18 mm): Symbol R201 [R]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(48.26 mm, 76.20 mm): Symbol J201 [PWR_EXT_3]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(48.26 mm, 116.84 mm): Symbol R202 [R]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(48.26 mm, 129.54 mm): Symbol R203 [R]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(48.26 mm, 142.24 mm): Symbol C203 [C]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(121.92 mm, 43.18 mm): Symbol F201 [PPTC]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(121.92 mm, 76.20 mm): Symbol C201 [C]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(134.62 mm, 129.54 mm): Symbol U202 [TPS3701DDCR]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(208.28 mm, 55.88 mm): Symbol U201 [AP7375-33W5-7]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(208.28 mm, 83.82 mm): Symbol C202 [C]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(213.36 mm, 116.84 mm): Symbol R204 [R]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(213.36 mm, 129.54 mm): Symbol R205 [R]
+[footprint_link_issues]: フットプリント 'D_SOD-123W' がライブラリ'Diode_SMD'に見つかりません
+    ; warning
+    @(322.58 mm, 48.26 mm): Symbol D201 [Schottky_candidate]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(322.58 mm, 48.26 mm): Symbol D201 [Schottky_candidate]
+[footprint_link_issues]: フットプリント 'D_SOD-123W' がライブラリ'Diode_SMD'に見つかりません
+    ; warning
+    @(322.58 mm, 76.20 mm): Symbol D202 [Schottky_candidate]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(322.58 mm, 76.20 mm): Symbol D202 [Schottky_candidate]
+[lib_symbol_issues]: 現在の構成にはシンボル ライブラリ 'PB2Review' が含まれていません
+    ; warning
+    @(322.58 mm, 104.14 mm): Symbol D203 [TVS_unidirectional]
+
+ ** ERC messages: 19  Errors 2  Warnings 17
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

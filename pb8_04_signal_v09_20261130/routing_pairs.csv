@@ -1,0 +1,5 @@
+From,To,Net,Layer,Width_mm,Result
+J2 A6/B6 link,R310.1,/J2_DP,F/I/F,0.2,CANDIDATE
+J2 A7/B7 link,R309.1,/J2_DM,F/I/F,0.2,CANDIDATE
+left VBUS via,right VBUS via,/PC_VBUS,B,1.5,REROUTED
+C202 supply via,J501.2,/3V3,B,0.5,REROUTED

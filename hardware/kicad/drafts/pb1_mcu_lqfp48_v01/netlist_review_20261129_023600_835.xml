@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Dropbox\my\circuit\pps_board\hardware\kicad\drafts\pb1_mcu_lqfp48_v01\pb1_mcu_lqfp48_review_v01.kicad_sch</source>
+    <date>2026-11-29T02:36:08</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>pps_board PB1 MCU + PB2 v06 review</title>
+        <company/>
+        <rev>PB1-draft-01</rev>
+        <date>2026-11-29</date>
+        <source>pb1_mcu_lqfp48_review_v01.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C201">
+      <value>1uF / 50V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b194f300-b9d0-4739-91e0-e12b9d717b25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>4.7uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fb4be93-9f1b-4381-bf9e-841dc57ab471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>10uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8193dfa8-a7d4-4d6a-b9e6-6d991c62869b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100nF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25a53d10-2dea-42f7-ae44-9e7a135d6ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D203">
+      <value>TVS TBD / DNP</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50ef8836-e95c-41f0-be75-808489077de5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F201">
+      <value>SMD1206P010TF</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PPTC" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bceb96d-714d-47db-ae5a-4d1f49d3e97a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J201">
+      <value>EXT PRE-REG</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PWR_EXT_3" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa864b8-882f-47c7-92ac-7e7740837c3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>0R / REMOVE FOR EXT</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bfaeea6-c340-4f52-a878-7c9dd1fd44f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW201">
+      <value>RESET / NO</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="RESET_NO" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e87afd64-d370-41ac-b45b-7f1c1af11968</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>CH32X035C8T6</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <datasheet>https://akizukidenshi.com/goodsaffix/CH32X035.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://akizukidenshi.com/goodsaffix/CH32X035.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB1Review" part="CH32X035C8T6" description="LQFP48 review symbol; pin numbering checked against WCH"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c032cb28-932d-458d-a515-9d3faba2c30a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U201">
+      <value>TPS70933DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps709.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TPS70933DBVR" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb1_mcu_lqfp48_review_v01"/>
+      <property name="Sheetfile" value="pb1_mcu_lqfp48_review_v01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e6e298e-5a46-44f5-8ba0-b62201bf79e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PB1Review" part="CH32X035C8T6">
+      <description>LQFP48 review symbol; pin numbering checked against WCH</description>
+      <docs>https://akizukidenshi.com/goodsaffix/CH32X035.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CH32X035C8T6</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://akizukidenshi.com/goodsaffix/CH32X035.pdf</field>
+        <field name="Description">LQFP48 review symbol; pin numbering checked against WCH</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PA15" type="bidirectional"/>
+        <pin num="2" name="PA16" type="bidirectional"/>
+        <pin num="3" name="PA17" type="bidirectional"/>
+        <pin num="4" name="PA18" type="bidirectional"/>
+        <pin num="5" name="PA19" type="bidirectional"/>
+        <pin num="6" name="PA20" type="bidirectional"/>
+        <pin num="7" name="PA21" type="bidirectional"/>
+        <pin num="8" name="PA22" type="bidirectional"/>
+        <pin num="9" name="PA23" type="bidirectional"/>
+        <pin num="10" name="PA0" type="bidirectional"/>
+        <pin num="11" name="PA1" type="bidirectional"/>
+        <pin num="12" name="PA2" type="bidirectional"/>
+        <pin num="13" name="PA3" type="bidirectional"/>
+        <pin num="14" name="PA4" type="bidirectional"/>
+        <pin num="15" name="PA5" type="bidirectional"/>
+        <pin num="16" name="PA6" type="bidirectional"/>
+        <pin num="17" name="PA7" type="bidirectional"/>
+        <pin num="18" name="PC6" type="bidirectional"/>
+        <pin num="19" name="PC7" type="bidirectional"/>
+        <pin num="20" name="PB0" type="bidirectional"/>
+        <pin num="21" name="PB1" type="bidirectional"/>
+        <pin num="22" name="PB2" type="bidirectional"/>
+        <pin num="23" name="PB3" type="bidirectional"/>
+        <pin num="24" name="PB4" type="bidirectional"/>
+        <pin num="25" name="PB5" type="bidirectional"/>
+        <pin num="26" name="PB6" type="bidirectional"/>
+        <pin num="27" name="PB7" type="bidirectional"/>
+        <pin num="28" name="PB8" type="bidirectional"/>
+        <pin num="29" name="PB9" type="bidirectional"/>
+        <pin num="30" name="PB10" type="bidirectional"/>
+        <pin num="31" name="PB11" type="bidirectional"/>
+        <pin num="32" name="PC16/PC11" type="bidirectional"/>
+        <pin num="33" name="PC17/PC10" type="bidirectional"/>
+        <pin num="34" name="PC18" type="bidirectional"/>
+        <pin num="35" name="PB12" type="bidirectional"/>
+        <pin num="36" name="PB13" type="bidirectional"/>
+        <pin num="37" name="PC19" type="bidirectional"/>
+        <pin num="38" name="PC14" type="bidirectional"/>
+        <pin num="39" name="PC15" type="bidirectional"/>
+        <pin num="40" name="PA8" type="bidirectional"/>
+        <pin num="41" name="PA9" type="bidirectional"/>
+        <pin num="42" name="PA10" type="bidirectional"/>
+        <pin num="43" name="PA11" type="bidirectional"/>
+        <pin num="44" name="PA12" type="bidirectional"/>
+        <pin num="45" name="PA13" type="bidirectional"/>
+        <pin num="46" name="PA14" type="bidirectional"/>
+        <pin num="47" name="GND" type="power_in"/>
+        <pin num="48" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="C">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PPTC">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">PPTC</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PWR_EXT_3">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PWR_EXT_3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="PREIN" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="R">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="RESET_NO">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">RESET_NO</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TPS70933DBVR">
+      <description>Review-only symbol</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps709.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS70933DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TVS_unidirectional">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS_unidirectional</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PB1Review">
+      <uri>${KIPRJMOD}/PB1Review.kicad_sym</uri>
+    </library>
+    <library logical="PB2Review">
+      <uri>${KIPRJMOD}/PB2Review.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C202" pin="1" pintype="passive"/>
+      <node ref="C204" pin="1" pintype="passive"/>
+      <node ref="C205" pin="1" pintype="passive"/>
+      <node ref="U101" pin="48" pinfunction="VDD_48" pintype="power_in"/>
+      <node ref="U201" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="2" name="/ADC_J1_VBUS" class="Default">
+      <node ref="U101" pin="10" pinfunction="PA0_10" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/ADC_J2_VBUS" class="Default">
+      <node ref="U101" pin="11" pinfunction="PA1_11" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/GND" class="Default">
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C202" pin="2" pintype="passive"/>
+      <node ref="C204" pin="2" pintype="passive"/>
+      <node ref="C205" pin="2" pintype="passive"/>
+      <node ref="D203" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J201" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SW201" pin="2" pintype="passive"/>
+      <node ref="U101" pin="47" pinfunction="GND_47" pintype="power_in"/>
+      <node ref="U201" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="5" name="/GPIO_PA2" class="Default">
+      <node ref="U101" pin="12" pinfunction="PA2_12" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/GPIO_PA3" class="Default">
+      <node ref="U101" pin="13" pinfunction="PA3_13" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/GPIO_PA4" class="Default">
+      <node ref="U101" pin="14" pinfunction="PA4_14" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/GPIO_PA5" class="Default">
+      <node ref="U101" pin="15" pinfunction="PA5_15" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/GPIO_PA6" class="Default">
+      <node ref="U101" pin="16" pinfunction="PA6_16" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/GPIO_PA7" class="Default">
+      <node ref="U101" pin="17" pinfunction="PA7_17" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/GPIO_PA8" class="Default">
+      <node ref="U101" pin="40" pinfunction="PA8_40" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/GPIO_PA9" class="Default">
+      <node ref="U101" pin="41" pinfunction="PA9_41" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/GPIO_PA12" class="Default">
+      <node ref="U101" pin="44" pinfunction="PA12_44" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/GPIO_PA13" class="Default">
+      <node ref="U101" pin="45" pinfunction="PA13_45" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/GPIO_PA14" class="Default">
+      <node ref="U101" pin="46" pinfunction="PA14_46" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/GPIO_PA15" class="Default">
+      <node ref="U101" pin="1" pinfunction="PA15_1" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/GPIO_PA16" class="Default">
+      <node ref="U101" pin="2" pinfunction="PA16_2" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/GPIO_PA17" class="Default">
+      <node ref="U101" pin="3" pinfunction="PA17_3" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/GPIO_PA18" class="Default">
+      <node ref="U101" pin="4" pinfunction="PA18_4" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/GPIO_PA19" class="Default">
+      <node ref="U101" pin="5" pinfunction="PA19_5" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/GPIO_PA20" class="Default">
+      <node ref="U101" pin="6" pinfunction="PA20_6" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/GPIO_PA21_RST" class="Default">
+      <node ref="U101" pin="7" pinfunction="PA21_7" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/GPIO_PA22" class="Default">
+      <node ref="U101" pin="8" pinfunction="PA22_8" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/GPIO_PA23" class="Default">
+      <node ref="U101" pin="9" pinfunction="PA23_9" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/GPIO_PB0" class="Default">
+      <node ref="U101" pin="20" pinfunction="PB0_20" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/GPIO_PB1" class="Default">
+      <node ref="U101" pin="21" pinfunction="PB1_21" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/GPIO_PB2" class="Default">
+      <node ref="U101" pin="22" pinfunction="PB2_22" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/GPIO_PB3" class="Default">
+      <node ref="U101" pin="23" pinfunction="PB3_23" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/GPIO_PB4" class="Default">
+      <node ref="U101" pin="24" pinfunction="PB4_24" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/GPIO_PB5" class="Default">
+      <node ref="U101" pin="25" pinfunction="PB5_25" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/GPIO_PB6" class="Default">
+      <node ref="U101" pin="26" pinfunction="PB6_26" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/GPIO_PB7" class="Default">
+      <node ref="U101" pin="27" pinfunction="PB7_27" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/GPIO_PB8" class="Default">
+      <node ref="U101" pin="28" pinfunction="PB8_28" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/GPIO_PB9" class="Default">
+      <node ref="U101" pin="29" pinfunction="PB9_29" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/GPIO_PB10" class="Default">
+      <node ref="U101" pin="30" pinfunction="PB10_30" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/GPIO_PB11" class="Default">
+      <node ref="U101" pin="31" pinfunction="PB11_31" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/GPIO_PB12" class="Default">
+      <node ref="U101" pin="35" pinfunction="PB12_35" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="/GPIO_PC6" class="Default">
+      <node ref="U101" pin="18" pinfunction="PC6_18" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/GPIO_PC7" class="Default">
+      <node ref="U101" pin="19" pinfunction="PC7_19" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="/I2C_SCL" class="Default">
+      <node ref="U101" pin="42" pinfunction="PA10_42" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="/I2C_SDA" class="Default">
+      <node ref="U101" pin="43" pinfunction="PA11_43" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="/INA_ALERT" class="Default">
+      <node ref="U101" pin="36" pinfunction="PB13_36" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/LDO_EN" class="Default">
+      <node ref="SW201" pin="1" pintype="passive"/>
+      <node ref="U201" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="44" name="/PC_VBUS" class="Default">
+      <node ref="J201" pin="1" pinfunction="VBUS_1" pintype="passive"/>
+      <node ref="R201" pin="1" pintype="passive"/>
+    </net>
+    <net code="45" name="/PD_CC1" class="Default">
+      <node ref="U101" pin="38" pinfunction="PC14_38" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/PD_CC2" class="Default">
+      <node ref="U101" pin="39" pinfunction="PC15_39" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="/PREIN" class="Default">
+      <node ref="F201" pin="1" pintype="passive"/>
+      <node ref="J201" pin="2" pinfunction="PREIN_2" pintype="passive"/>
+      <node ref="R201" pin="2" pintype="passive"/>
+    </net>
+    <net code="48" name="/REG_IN" class="Default">
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="D203" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F201" pin="2" pintype="passive"/>
+      <node ref="U201" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="49" name="/SDI_DCK" class="Default">
+      <node ref="U101" pin="37" pinfunction="PC19_37" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="/SDI_DIO" class="Default">
+      <node ref="U101" pin="34" pinfunction="PC18_34" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="/USB_DM" class="Default">
+      <node ref="U101" pin="32" pinfunction="PC16/PC11_32" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="/USB_DP" class="Default">
+      <node ref="U101" pin="33" pinfunction="PC17/PC10_33" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="unconnected-(U201-NC-Pad4)" class="Default">
+      <node ref="U201" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

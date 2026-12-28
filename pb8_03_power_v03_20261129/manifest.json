@@ -1,0 +1,117 @@
+{
+  "package": "pb8_03_power_v03_20261129",
+  "files": [
+    {
+      "path": "Build-PB8-03.ps1",
+      "sha256": "28372eb86042b43ca97cb31d80c3c3edea15da8314fe67cb1c446f56c6bd34c8"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "b79da9a9a803305ae1ee63937a7be57ae5dc57af2d8d56fd8bd35da7388b9632"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b2c2fef5a6422e6bdda5cba03f92e68e56807b7b2cfefba60988c11388bc4f2a"
+    },
+    {
+      "path": "board_additions.txt",
+      "sha256": "81fed2ab7dc67de56c9a3433eec04c0711cb1e4116c071bbe2bba17c57ec29dd"
+    },
+    {
+      "path": "draft/PB1Review.kicad_sym",
+      "sha256": "84ec2f33e9cacbc79e9f7e07eeab68ecafc2c87b5556504423b993c28783dce0"
+    },
+    {
+      "path": "draft/PB1_PB2_PB3_PB4_PB5_BOM_DRAFT.csv",
+      "sha256": "e20c6bf0824ed47026482b5d97d7a529bcc75111c9fb496b88aaed445819870c"
+    },
+    {
+      "path": "draft/PB1_PB2_PB3_PB4_PB5_PIN_NETS.csv",
+      "sha256": "a33e77ae0fe8f644cd22436e2ca96d9568838d38acc9690bff5f38d7d55be61a"
+    },
+    {
+      "path": "draft/PB2Review.kicad_sym",
+      "sha256": "b508968b01bf78101e797c570f934a343923e5567d1017a71d2a9b4cae21056d"
+    },
+    {
+      "path": "draft/PB3Review.kicad_sym",
+      "sha256": "d7dc8b67737cc63e849d853182401a723ccb85db9972cd0cc03e9bc754454917"
+    },
+    {
+      "path": "draft/PB4Review.kicad_sym",
+      "sha256": "f4487a595dfb7367c9d6b7dd5e11301f55d0d8968d0fa096fc086d02854cb991"
+    },
+    {
+      "path": "draft/PB5Review.kicad_sym",
+      "sha256": "9078418f34c208605a118be0e32d6f6f3e95a57838083bd2e10d5a2f9ab8ccdf"
+    },
+    {
+      "path": "draft/PPSBoard.pretty/SW_XKB_TS-1187A-B-A-B.kicad_mod",
+      "sha256": "15301c328bcc42cae654e6da34226e46f81c6efa177b7e7a3c9945f9c6800385"
+    },
+    {
+      "path": "draft/PPSBoard.pretty/USB_C_GCT_USB4105_GF_A_GND105_Review.kicad_mod",
+      "sha256": "1a3c0a5b4681388847341a546b0497fa0300f719a2577c51ce601d827e25b0fa"
+    },
+    {
+      "path": "draft/fp-lib-table",
+      "sha256": "7f5fc30e5b735f504cb7ba826f54210b75c3cc0d9a816f13256f1a2a47fdfe79"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_pcb",
+      "sha256": "e13b98f4e1a5505ca3154a0549a707ab4dc48849bb373ef68b94a83fd147fe8a"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_pro",
+      "sha256": "5fc936d2ba4383da93d1ea4790c9b8f2e76f48d55a121a54f32aa08cdc5cbe54"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_sch",
+      "sha256": "2db08779162f0c7321f0ca4e633cb32864f81e454396c9b468a437fff1a33c30"
+    },
+    {
+      "path": "draft/sym-lib-table",
+      "sha256": "f499c45dd5272e01e579427c00f290d78adeebd416a2faed90e68626b0fc3438"
+    },
+    {
+      "path": "draft/verify_erc.py",
+      "sha256": "e76a430dba24cf76ad7c801dd931fbe1f493f93ddb9ef49c4f9d024255281f99"
+    },
+    {
+      "path": "draft/verify_netlist.py",
+      "sha256": "f5111f07f120fefb661203311cf8bc2a7a1fbeac6cfdaa5b9a98bb13f7ff8ff8"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "1a2470e73ec1905278ca9c43ea35b1dabb77bf84e23715aab917277519152980"
+    },
+    {
+      "path": "routing_pairs.csv",
+      "sha256": "4fa1a17ddb7a288e33742dc5fb5e4c910ab99e26581e66bdbe0947e1d5a7997c"
+    },
+    {
+      "path": "routing_plan.json",
+      "sha256": "717d04f3b13386cdf1b9963314de12f345ab4445d80904716ffc22570e4e4f98"
+    },
+    {
+      "path": "routing_segments.csv",
+      "sha256": "9edfb4819b57e9cf61469f9ed14c890405e0640976bae61ff1fe5c202721e71d"
+    },
+    {
+      "path": "verify_drc.py",
+      "sha256": "49cba29ac318d49d0f0db8ce8264734734cab7526e7f4f4ff39c4617e58f44ab"
+    },
+    {
+      "path": "verify_filled.py",
+      "sha256": "fe3d09e53a4a85d58b85143b89ba7a3c40aa272081ac7ea9d98f79cfccb8f112"
+    },
+    {
+      "path": "verify_footprint_assignment.py",
+      "sha256": "1c52fd57d888c516d8adb19e1077b53e138e9820be28906fd1fec93c4c23c283"
+    },
+    {
+      "path": "verify_routing.py",
+      "sha256": "f15d579b52732f106ca90a13f46c1b76ad33fa7178e23d7cf088cc4a19a7746c"
+    }
+  ]
+}

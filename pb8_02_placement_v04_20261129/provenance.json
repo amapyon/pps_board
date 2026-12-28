@@ -1,0 +1,42 @@
+{
+  "baseline_pcb_sha256": "8c4d811d2cebad649e0853ff099886f987f9a76d0c6634112ff5fa43371505ec",
+  "baseline_review_sha256": "613f1fa9ea1d0e055a8b60555a7581adc6482f7760a8533085c9e4d8c5b6fdac",
+  "candidate_pcb_sha256": "91a8f148a54876093b784db0bcfe03a3d4611f12a7679e8bbffaf0b5bdc1f219",
+  "old_clearance_mm": 0.19440271884718247,
+  "new_clearance_mm": 0.2918767828015137,
+  "modified_pads": [
+    {
+      "ref": "J1",
+      "pad": "A1"
+    },
+    {
+      "ref": "J1",
+      "pad": "A12"
+    },
+    {
+      "ref": "J1",
+      "pad": "B1"
+    },
+    {
+      "ref": "J1",
+      "pad": "B12"
+    },
+    {
+      "ref": "J2",
+      "pad": "A1"
+    },
+    {
+      "ref": "J2",
+      "pad": "A12"
+    },
+    {
+      "ref": "J2",
+      "pad": "B1"
+    },
+    {
+      "ref": "J2",
+      "pad": "B12"
+    }
+  ],
+  "source_v09_sha256": "bb24a4504e9f0033c644cdbdf9aa9d92bb99898da4b53b1843a32308574f48ac"
+}

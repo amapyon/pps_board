@@ -1,0 +1,1 @@
+	(zone (net "/GND") (layer "In1.Cu") (uuid "02599002-314c-50b7-a97b-6b8b863348f8") (name "GND_L2_REVIEW") (hatch edge 0.5) (connect_pads yes (clearance 0.25)) (min_thickness 0.2) (fill yes (thermal_gap 0.3) (thermal_bridge_width 0.4) (island_removal_mode 0)) (polygon (pts (xy 50.4 50.4) (xy 69.92 50.4) (xy 69.92 130.88) (xy 50.4 130.88))))

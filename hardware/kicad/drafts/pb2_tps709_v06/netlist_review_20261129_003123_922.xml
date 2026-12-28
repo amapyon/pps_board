@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Dropbox\my\circuit\pps_board\hardware\kicad\drafts\pb2_tps709_v06\pb2_tps709_review_v06.kicad_sch</source>
+    <date>2026-11-29T00:31:32</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>pps_board PB2 TPS70933 power review</title>
+        <company/>
+        <rev>draft-06</rev>
+        <date>2026-11-28</date>
+        <source>pb2_tps709_review_v06.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C201">
+      <value>1uF / 50V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b194f300-b9d0-4739-91e0-e12b9d717b25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>4.7uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fb4be93-9f1b-4381-bf9e-841dc57ab471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>10uF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8193dfa8-a7d4-4d6a-b9e6-6d991c62869b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>100nF / 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="C" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25a53d10-2dea-42f7-ae44-9e7a135d6ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D203">
+      <value>TVS TBD / DNP</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TVS_unidirectional" description=""/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50ef8836-e95c-41f0-be75-808489077de5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F201">
+      <value>SMD1206P010TF</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PPTC" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bceb96d-714d-47db-ae5a-4d1f49d3e97a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J201">
+      <value>EXT PRE-REG</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="PWR_EXT_3" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efa864b8-882f-47c7-92ac-7e7740837c3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>0R / REMOVE FOR EXT</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="R" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bfaeea6-c340-4f52-a878-7c9dd1fd44f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW201">
+      <value>RESET / NO</value>
+      <footprint>Button_Switch_SMD:SW_SPST_TL3342</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="RESET_NO" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e87afd64-d370-41ac-b45b-7f1c1af11968</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U201">
+      <value>TPS70933DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps709.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PB2Review" part="TPS70933DBVR" description="Review-only symbol"/>
+      <property name="Sheetname" value="pb2_tps709_review_v06"/>
+      <property name="Sheetfile" value="pb2_tps709_review_v06.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e6e298e-5a46-44f5-8ba0-b62201bf79e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PB2Review" part="C">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PPTC">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">PPTC</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="PWR_EXT_3">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">PWR_EXT_3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="PREIN" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="R">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="RESET_NO">
+      <description>Review-only symbol</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">RESET_NO</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_TL3342</field>
+        <field name="Datasheet"/>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TPS70933DBVR">
+      <description>Review-only symbol</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps709.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS70933DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps709.pdf</field>
+        <field name="Description">Review-only symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="PB2Review" part="TVS_unidirectional">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS_unidirectional</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PB2Review">
+      <uri>${KIPRJMOD}/PB2Review.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C202" pin="1" pintype="passive"/>
+      <node ref="C204" pin="1" pintype="passive"/>
+      <node ref="C205" pin="1" pintype="passive"/>
+      <node ref="U201" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C202" pin="2" pintype="passive"/>
+      <node ref="C204" pin="2" pintype="passive"/>
+      <node ref="C205" pin="2" pintype="passive"/>
+      <node ref="D203" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J201" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="SW201" pin="2" pintype="passive"/>
+      <node ref="U201" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="3" name="/LDO_EN" class="Default">
+      <node ref="SW201" pin="1" pintype="passive"/>
+      <node ref="U201" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="4" name="/PC_VBUS" class="Default">
+      <node ref="J201" pin="1" pinfunction="VBUS_1" pintype="passive"/>
+      <node ref="R201" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/PREIN" class="Default">
+      <node ref="F201" pin="1" pintype="passive"/>
+      <node ref="J201" pin="2" pinfunction="PREIN_2" pintype="passive"/>
+      <node ref="R201" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/REG_IN" class="Default">
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="D203" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F201" pin="2" pintype="passive"/>
+      <node ref="U201" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="7" name="unconnected-(U201-NC-Pad4)" class="Default">
+      <node ref="U201" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

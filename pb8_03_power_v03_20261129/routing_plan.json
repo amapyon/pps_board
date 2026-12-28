@@ -1,0 +1,29 @@
+{
+  "routes": [
+    [
+      "/GND",
+      "F",
+      0.25,
+      [
+        55.625,
+        80.5
+      ],
+      [
+        55.625,
+        86.5
+      ],
+      "SW201 duplicate GND land 2 to 2"
+    ]
+  ],
+  "vias": [],
+  "results": [
+    [
+      "SW201.2 (55.625,80.5)",
+      "SW201.2 (55.625,86.5)",
+      "/GND",
+      "F",
+      0.25,
+      "CANDIDATE; KiCad validation pending"
+    ]
+  ]
+}

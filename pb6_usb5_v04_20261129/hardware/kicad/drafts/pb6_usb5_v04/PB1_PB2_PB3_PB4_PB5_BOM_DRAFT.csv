@@ -1,0 +1,57 @@
+﻿Ref,Value,Footprint_candidate,LCSC,Mount,Status
+F201,MF-FSMF035X-2,Fuse:Fuse_0603_1608Metric,C116602,FIT candidate,350mA hold at 23C; 6V max; R1max 1.4ohm; thermal derating and fault coordination TBD
+U201,XC6227C331MR-G,Package_TO_SOT_SMD:SOT-23-5,C216640,FIT candidate,Review candidate 3.3V 700mA; 1.7-6V operating; reverse current protection; CE external pullup; thermal and transient verification required
+C202,4.7uF / 16V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,XC6227 3.3V requires effective output capacitance >=2.2uF; DC bias/temperature verify
+D203,SMAJ6.0A / DNP,Diode_SMD:D_SMA,C223993,DNP,DNP; candidate only; 6V VRWM; transient/negative clamp and coordination TBD
+C201,1uF / 50V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,XC6227 requires 1uF input; retain nominal 1uF pending effective capacitance / USB inrush review
+SW201,RESET / NO,Button_Switch_SMD:SW_SPST_TL3342,C2918453,FIT candidate,RESET shorts CE to GND; R201 pullup enables when open; reset discharge and restart TBD
+C204,10uF / 16V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,MCU local bulk; count once in integrated design
+C205,100nF / 16V X7R,Capacitor_SMD:C_0603_1608Metric,,FIT candidate,MCU VDD local; count once
+U101,CH32X035C8T6,Package_QFP:LQFP-48_7x7mm_P0.5mm,C29779902,FIT candidate,LQFP48 candidate; physical pad review and user approval pending
+J1,USB4105-GF-A / PD,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560,FIT candidate,connector candidate; J1 D+/D-/SBU NC; shell GND
+J2,USB4105-GF-A / PC,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560,FIT candidate,connector candidate; both orientations tied at connector; shell GND
+R301,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Rd candidate; verify effective termination with MCU powered/unpowered
+R305,0R / J1 TEST,Resistor_SMD:R_0603_1608Metric,,FIT candidate,0R baseline; alternative ASMD0603-010-30V C2982255; mutually exclusive; footprint land compatibility and signal integrity TBD
+R302,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Rd candidate; verify effective termination with MCU powered/unpowered
+R306,0R / J1 TEST,Resistor_SMD:R_0603_1608Metric,,FIT candidate,0R baseline; alternative ASMD0603-010-30V C2982255; mutually exclusive; footprint land compatibility and signal integrity TBD
+R303,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Rd candidate; verify effective termination with MCU powered/unpowered
+R304,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Rd candidate; verify effective termination with MCU powered/unpowered
+R309,0R / DM tune,Resistor_SMD:R_0603_1608Metric,,FIT candidate,0R baseline; alternative ASMD0603-010-30V C2982255; mutually exclusive; footprint land compatibility and signal integrity TBD
+R310,0R / DP tune,Resistor_SMD:R_0603_1608Metric,,FIT candidate,0R baseline; alternative ASMD0603-010-30V C2982255; mutually exclusive; footprint land compatibility and signal integrity TBD
+R311,4.7k / BOOT,Resistor_SMD:R_0603_1608Metric,,FIT candidate,candidate based on reference board
+SW301,BOOT / NO,Button_Switch_SMD:SW_SPST_TL3342,,FIT candidate,hold for power-on ISP; verify WCH bootloader
+J301,SDI / VREF OPT,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,DNP,header candidate; do not connect debugger power
+R312,0R / VREF OPT,Resistor_SMD:R_0603_1608Metric,,DNP,only fit after debugger reference-only condition proven; never supply 3V3
+D301,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+D302,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+D303,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+D304,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+D305,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+D306,ESD TBD / DNP,Diode_SMD:D_SOD-323,,DNP,SOD-323 placeholder only; select capacitance/clamp/abs max; CC OVP separate
+J401,I_IN / I_OUT,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,DNP,"DNP terminal footprint candidate; user install; 3A target, PCB and terminal rating TBD"
+R401,10mR / 2W / 1%,Resistor_SMD:R_2512_6332Metric,C105366,FIT candidate,FMF25FPJR010-LH candidate; Kelvin from resistor pads; 3A target only
+J402,EXT SHUNT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,DNP,Sense only; no load current; connector DNP
+J403,V_SENSE / GND / ALERT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,DNP,"DNP; independent voltage input; ALERT open drain, 3V3 only"
+R402,0R / INT+,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Internal Kelvin sense; fit candidate
+R403,0R / INT-,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Internal Kelvin sense; fit candidate
+R404,0R / EXT+,Resistor_SMD:R_0603_1608Metric,,DNP,DNP; exclusive with internal links
+R405,0R / EXT-,Resistor_SMD:R_0603_1608Metric,,DNP,DNP; exclusive with internal links
+JP401,SHUNT SELECT,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,DNP,DNP; INT 1-3 2-4; EXT 3-5 4-6; remove all four links
+R406,10R / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Matched series input filter; Kelvin routing
+R407,10R / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Matched series input filter; Kelvin routing
+C402,100nF / 50V,Capacitor_SMD:C_0603_1608Metric,,FIT candidate,"Differential filter, X7R; verify leakage and effective capacitance"
+U401,INA226AIDGSR,Package_SO:TSSOP-10_3x3mm_P0.5mm,C49851,FIT candidate,0x40; independent bus sense; common-mode 0-20V target
+C401,100nF / 16V,Capacitor_SMD:C_0603_1608Metric,,FIT candidate,Place close to VS/GND
+R408,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,3.3V pull-up; external pins must not drive high when board off
+R409,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,3.3V pull-up; external pins must not drive high when board off
+R410,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,3.3V pull-up; external pins must not drive high when board off
+R411,100k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,FIT candidate; user declined dedicated ADC backfeed protection; off-state rating unresolved
+R412,12k / 1%,Resistor_SMD:R_0603_1608Metric,,FIT candidate,Divider bottom; 100k/12k nominal divider; off-state rating unresolved
+C403,10nF / 16V,Capacitor_SMD:C_0603_1608Metric,,FIT candidate,ADC RC filter; sampling time TBD
+J501,PORT A / 23,Connector_PinHeader_2.54mm:PinHeader_1x23_P2.54mm_Vertical,,DNP,"DNP, 21 GPIO + 3V3 out/GND; PA21 option bytes TBD"
+J502,PORT B/C / 22,Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical,,DNP,"DNP; I2C and ALERT shared; 3V3 logic, no drive when board off"
+J503,PD_VBUS / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,DNP,"DNP; 3A design target only; raw J1 VBUS, no branch fuse"
+J504,PC_VBUS / GND,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,DNP,DNP retained pending deletion decision; nominal USB 5V OUT only; no external injection; USB current budget TBD
+R201,10k / CE pullup,Resistor_SMD:R_0603_1608Metric,,FIT candidate,CE pullup; SW201 shorts CE to GND; 0.5mA at 5V during reset
+F307,JK-SMD0603-001,Fuse:Fuse_0603_1608Metric,C2687114,FIT candidate,10mA hold / 30V PPTC; 0R baseline alternative; effective Rd and land compatibility TBD
+F308,JK-SMD0603-001,Fuse:Fuse_0603_1608Metric,C2687114,FIT candidate,10mA hold / 30V PPTC; 0R baseline alternative; effective Rd and land compatibility TBD

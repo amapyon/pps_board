@@ -1,0 +1,3 @@
+	(segment (start 51.270000 60.160000) (end 52.000000 61.550000) (width 0.500000) (layer "B.Cu") (net "/3V3") (uuid "3472f747-b9e0-45e3-905c-ce33b3f5a545"))
+	(segment (start 52.000000 61.550000) (end 55.700000 63.600000) (width 0.500000) (layer "B.Cu") (net "/3V3") (uuid "52d40c3f-3b96-4908-9bc6-b12053a7f9e8"))
+	(segment (start 55.700000 63.600000) (end 61.359330 62.525000) (width 0.500000) (layer "B.Cu") (net "/3V3") (uuid "a74a620f-7646-4337-9b59-1876b2bbb2b4"))

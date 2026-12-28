@@ -1,0 +1,2 @@
+0 個の違反を検出しました
+DRC レポートを C:/Dropbox/my/circuit/pps_board/pb6_usb5_v03_20261129/validation/20261129_145352_733/erc.rpt に保存しました

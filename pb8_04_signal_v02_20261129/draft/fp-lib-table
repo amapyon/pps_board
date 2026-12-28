@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PPSBoard") (type "KiCad") (uri "${KIPRJMOD}/PPSBoard.pretty") (options "") (descr "PPS_BOARD review footprints"))
+)

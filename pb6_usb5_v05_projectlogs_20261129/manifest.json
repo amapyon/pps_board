@@ -1,0 +1,85 @@
+{
+  "package": "pb6_usb5_v05_projectlogs_20261129",
+  "base_sha256": "cf42a046fe56820823f74c15886ee05ca8a40d2f600a72db9c5edc6f3f4d1df0",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "3e3005bc2cab1c3b7dfc719c412f492ed160af4f1646ec81432a7e5e38a32dac"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a88bd95952373da44e1a4b4138055b42f7bf45526f9692ea17c637a536765255"
+    },
+    {
+      "path": "Test-PB6-USB5-V05.ps1",
+      "sha256": "60b8df6e1759723680380d3bdb054226a444ac73294c57a87fc675d648e4f024"
+    },
+    {
+      "path": "docs/PB6_USB5_INTEGRATION_V03.md",
+      "sha256": "3bad944199b1a44078746493894b7f41333575909b539ff0690db3dc80c460a3"
+    },
+    {
+      "path": "docs/PB6_USB5_INTEGRATION_V04.md",
+      "sha256": "4c9bf63cb4a52e86345f9c11356e2613d65d187227015467fb4a731b9b580e9f"
+    },
+    {
+      "path": "docs/PB6_USB5_INTEGRATION_V05.md",
+      "sha256": "1dfd785a732cccc656fc3ac2c716270bca3674e0c32d33e5b64bbddca7c59610"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB1Review.kicad_sym",
+      "sha256": "84ec2f33e9cacbc79e9f7e07eeab68ecafc2c87b5556504423b993c28783dce0"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB1_PB2_PB3_PB4_PB5_BOM_DRAFT.csv",
+      "sha256": "5f045b7e9fc94c029c672ee3b4cc16d5ab83d76d499c4bdebe295ea084d7c465"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB1_PB2_PB3_PB4_PB5_PIN_NETS.csv",
+      "sha256": "a5d48b4f047a60de66d526790c849301d52a6cdddc49de9e89b59ddb9f043b69"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB2Review.kicad_sym",
+      "sha256": "18ac59fd045ed72bbf2014eab1c0b4038b58ebf9034c06aa44c68a0b3758e807"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB3Review.kicad_sym",
+      "sha256": "aaf3ee5550a912560dd4850b76dcc8df8b0ae31b85b51c4a2f2512669f49ce8d"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB4Review.kicad_sym",
+      "sha256": "cf6d6ccd2ce7e630456f9557fc214a678c68a5c0bab2098a07d5da37ca68b1d0"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/PB5Review.kicad_sym",
+      "sha256": "5bf3cde1bec845bd57ff8b36b01d8ee1e073f68fc5ccc8ce4ddb2dca552174d6"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/pb6_usb5_review_v05.kicad_pro",
+      "sha256": "4e8edc439c81e4f801255cad0fdb6deeeb1f3a82d093a35a70f27a878278fdbf"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/pb6_usb5_review_v05.kicad_sch",
+      "sha256": "0c528567ba101ca5f5bee7616ed8ed35099488b8ac85fbec95a43dcb62896081"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/sym-lib-table",
+      "sha256": "f499c45dd5272e01e579427c00f290d78adeebd416a2faed90e68626b0fc3438"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/verify_erc.py",
+      "sha256": "e76a430dba24cf76ad7c801dd931fbe1f493f93ddb9ef49c4f9d024255281f99"
+    },
+    {
+      "path": "hardware/kicad/drafts/pb6_usb5_v05/verify_netlist.py",
+      "sha256": "f5111f07f120fefb661203311cf8bc2a7a1fbeac6cfdaa5b9a98bb13f7ff8ff8"
+    }
+  ],
+  "verification": {
+    "static": "PASS",
+    "kicad": "NOT_TESTED",
+    "powershell_5_1": "NOT_TESTED",
+    "hardware": "NOT_TESTED",
+    "fabrication": "HOLD"
+  }
+}

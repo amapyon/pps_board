@@ -1,0 +1,10 @@
+{
+  "baseline_archive_sha256": "f4bbcefc7e57b1f3def89ea4c749092b4f5c01d17062a22278e2b27c9b6ca93d",
+  "baseline_pcb_sha256": "e13b98f4e1a5505ca3154a0549a707ab4dc48849bb373ef68b94a83fd147fe8a",
+  "baseline_filled_pcb_sha256": "d9b7bf54078d8cf560a88e6bac2266310e9ae428cc406f5acb99919e2bca6783",
+  "candidate_pcb_sha256": "59d7e7a6438ebfa26cd50dbfd76d0be6543ee28c2b147154db19fe498cad044b",
+  "added_segments": 63,
+  "added_vias": 13,
+  "added_zones": 0,
+  "fabrication": "HOLD"
+}

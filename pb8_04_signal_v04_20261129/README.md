@@ -1,0 +1,7 @@
+# PB8-04 v04 - 4-layer migration candidate
+
+Source: verified PB8-04 v02 (2026-11-29 22:42:43 JST). v03 failed its gate and is not included. Existing 204 tracks, 54 through vias, 53 footprints, original B.Cu GND zone and all schematic/pin data preserved. Add In1.Cu (power, reserved for GND) and In2.Cu (signal, empty). Add an unfilled GND zone on In1.Cu, same polygon as existing B.Cu zone. No changes to physical stackup parameters yet: nominal board thickness remains 1.6 mm; final dielectric/copper selection pending. No USB routing added. No stock library changes.
+
+Run Build-PB8-04.ps1 with ProjectRoot C:\Dropbox\my\circuit\pps_board. It checks package and v02 source ZIP plus actual v02 unfilled/filled PCB hashes, writes new unique draft/log folders, runs ERC/netlist/footprint checks, then refills both zones and validates persisted copper layers and routing. DRC gate is the same as the v02 gate: <=76 open items, no non-routing errors, no unknown opens, no regression of mandatory power/analog/signal connectivity. Existing silk warnings are permitted. Any failure is retained for investigation. No fabrication/power-up approval. Do not delete v02 or v03 records.
+
+Design intent: L1 critical signals/components, L2 continuous GND, L3 power/auxiliary, L4 GPIO/legacy power routes and provisional GND pour. L2 remains free of routed tracks. Current capacity, plane constrictions, stackup/impedance, and assembly remain unqualified. Windows KiCad run required.

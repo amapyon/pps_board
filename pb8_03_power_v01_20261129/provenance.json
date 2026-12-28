@@ -1,0 +1,13 @@
+{
+  "baseline_archive_sha256": "5d8afc7bf0a7824780edd8b22ee2947572a03c6b61a9190e5621779233735de3",
+  "baseline_pcb_sha256": "987309cdaa2b97ffbb54ac4e4571c6e749304aa6e28b55b449b205173695800f",
+  "candidate_pcb_sha256": "ec74c03aae417c853645659f26169b45531e280e3d70ee0e05a12cb4bfbcce84",
+  "added_segments": 57,
+  "added_vias": 11,
+  "pairs": 22,
+  "board_size_mm": [
+    20.32,
+    81.28
+  ],
+  "fabrication": "HOLD"
+}

@@ -1,0 +1,121 @@
+{
+  "package": "pb8_04_signal_v08_20261129",
+  "files": [
+    {
+      "path": "Build-PB8-04.ps1",
+      "sha256": "c2c51bb800bc76fc04957118961d40b9b9dae5c360577ce32c9940b88582363f"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f1b6beeea324f86e1dc9d04e9bef29b24707492d3912e56dd29221cebb3b3106"
+    },
+    {
+      "path": "README.md",
+      "sha256": "571ef1837d8d1d6fefd803c9e798b903c0ec7bb4ee88dd7ed6e8fa6e6c38ce7e"
+    },
+    {
+      "path": "board_additions.txt",
+      "sha256": "4a73f0c55625de475646a7006c5136c9cc94251f7b70869d4c4257c1f714570d"
+    },
+    {
+      "path": "draft/PB1Review.kicad_sym",
+      "sha256": "84ec2f33e9cacbc79e9f7e07eeab68ecafc2c87b5556504423b993c28783dce0"
+    },
+    {
+      "path": "draft/PB1_PB2_PB3_PB4_PB5_BOM_DRAFT.csv",
+      "sha256": "e20c6bf0824ed47026482b5d97d7a529bcc75111c9fb496b88aaed445819870c"
+    },
+    {
+      "path": "draft/PB1_PB2_PB3_PB4_PB5_PIN_NETS.csv",
+      "sha256": "a33e77ae0fe8f644cd22436e2ca96d9568838d38acc9690bff5f38d7d55be61a"
+    },
+    {
+      "path": "draft/PB2Review.kicad_sym",
+      "sha256": "b508968b01bf78101e797c570f934a343923e5567d1017a71d2a9b4cae21056d"
+    },
+    {
+      "path": "draft/PB3Review.kicad_sym",
+      "sha256": "d7dc8b67737cc63e849d853182401a723ccb85db9972cd0cc03e9bc754454917"
+    },
+    {
+      "path": "draft/PB4Review.kicad_sym",
+      "sha256": "f4487a595dfb7367c9d6b7dd5e11301f55d0d8968d0fa096fc086d02854cb991"
+    },
+    {
+      "path": "draft/PB5Review.kicad_sym",
+      "sha256": "9078418f34c208605a118be0e32d6f6f3e95a57838083bd2e10d5a2f9ab8ccdf"
+    },
+    {
+      "path": "draft/PPSBoard.pretty/SW_XKB_TS-1187A-B-A-B.kicad_mod",
+      "sha256": "15301c328bcc42cae654e6da34226e46f81c6efa177b7e7a3c9945f9c6800385"
+    },
+    {
+      "path": "draft/PPSBoard.pretty/USB_C_GCT_USB4105_GF_A_GND105_Review.kicad_mod",
+      "sha256": "1a3c0a5b4681388847341a546b0497fa0300f719a2577c51ce601d827e25b0fa"
+    },
+    {
+      "path": "draft/fp-lib-table",
+      "sha256": "7f5fc30e5b735f504cb7ba826f54210b75c3cc0d9a816f13256f1a2a47fdfe79"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_pcb",
+      "sha256": "4d78a197b5999e229b1351a82dc194d7356db758c4bffc2d03dc48e3c8de47d1"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_pro",
+      "sha256": "5fc936d2ba4383da93d1ea4790c9b8f2e76f48d55a121a54f32aa08cdc5cbe54"
+    },
+    {
+      "path": "draft/pb6_usb5_review_v09.kicad_sch",
+      "sha256": "2db08779162f0c7321f0ca4e633cb32864f81e454396c9b468a437fff1a33c30"
+    },
+    {
+      "path": "draft/sym-lib-table",
+      "sha256": "f499c45dd5272e01e579427c00f290d78adeebd416a2faed90e68626b0fc3438"
+    },
+    {
+      "path": "draft/verify_erc.py",
+      "sha256": "e76a430dba24cf76ad7c801dd931fbe1f493f93ddb9ef49c4f9d024255281f99"
+    },
+    {
+      "path": "draft/verify_netlist.py",
+      "sha256": "f5111f07f120fefb661203311cf8bc2a7a1fbeac6cfdaa5b9a98bb13f7ff8ff8"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "7e75bb897a96e49fd6acd2e9962740d94bf227e253373dfb3d7763998835586e"
+    },
+    {
+      "path": "routing_delta.json",
+      "sha256": "8c894a97b7cec8c7a64814885028f5c2e39b981886ce2b00c61e4d9aadb4d0f1"
+    },
+    {
+      "path": "routing_pairs.csv",
+      "sha256": "5e712c9f9ba8423d64fd93016fb8861c82a6bdfdc855605f81533fde2c758836"
+    },
+    {
+      "path": "routing_plan.json",
+      "sha256": "5b0911a7d1ca741e0c49d46570b2aa66d3f211775c47a5a62cc51026739c87bc"
+    },
+    {
+      "path": "routing_segments.csv",
+      "sha256": "bc9c894b5fa9503f0a271bd031acda820fc4d8275841b97ff044391ca8b21b0c"
+    },
+    {
+      "path": "verify_drc.py",
+      "sha256": "b20bd35a515c53d29e6910c45c41052e7a264b9a01a1a6d16a43d225cf0445c9"
+    },
+    {
+      "path": "verify_filled.py",
+      "sha256": "295685f0c74b5a88155f67e821f1041ba01f5198b9e96146557103f5c59ea166"
+    },
+    {
+      "path": "verify_footprint_assignment.py",
+      "sha256": "1c52fd57d888c516d8adb19e1077b53e138e9820be28906fd1fec93c4c23c283"
+    },
+    {
+      "path": "verify_routing.py",
+      "sha256": "7033f3eb4942c96b4676c0990fb192a2370b76988804e871d92b3f053d38e36e"
+    }
+  ]
+}

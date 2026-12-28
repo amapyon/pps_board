@@ -1,0 +1,12 @@
+﻿Ref,Value,Footprint_candidate,LCSC,Mount,Status
+R201,0R / REMOVE FOR EXT,Resistor_SMD:R_0603_1608Metric,,FIT candidate,remove before using external pre-regulator
+F201,SMD1206P010TF,Fuse:Fuse_1206_3216Metric,C492007,FIT candidate,100mA hold 60V; 10ohm R1max; candidate
+U201,TPS70933DBVR,Package_TO_SOT_SMD:SOT-23-5,C89347,FIT candidate,approved LDO type; not A/B variant
+C202,4.7uF / 16V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,"effective Cout >=1.5uF, <=47uF including downstream"
+J201,EXT PRE-REG,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,DNP,J2-derived regulated 5V only; never connect J1 or independent supply
+D203,TVS TBD / DNP,Diode_SMD:D_SMA,,DNP,not selected; 32V abs max at IN; footprint provisional; no surge guarantee
+C201,1uF / 50V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,input decoupling at U201; DC bias verify
+SW201,RESET / NO,Button_Switch_SMD:SW_SPST_TL3342,C2918453,FIT candidate,"switch candidate; open enables, hold shorts EN to GND; no VIN tie; leakage/contact and footprint verify"
+C204,10uF / 16V X7R,Capacitor_SMD:C_0805_2012Metric,,FIT candidate,MCU local bulk; count once in integrated design
+C205,100nF / 16V X7R,Capacitor_SMD:C_0603_1608Metric,,FIT candidate,MCU VDD local; count once
+U101,CH32X035C8T6,Package_QFP:LQFP-48_7x7mm_P0.5mm,C29779902,FIT candidate,LQFP48 candidate; physical pad review and user approval pending

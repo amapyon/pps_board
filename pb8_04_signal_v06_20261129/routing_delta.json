@@ -1,0 +1,8 @@
+{
+  "removed": [
+    "\t(segment (start 60.287500 59.500000) (end 59.762500 60.409330) (width 0.200000) (layer \"F.Cu\") (net \"/CC1_PC\") (uuid \"0f32fd22-deb3-4412-b95a-22d458cac3cd\"))\n",
+    "\t(via (at 59.762500 60.409330) (size 0.600000) (drill 0.300000) (layers \"F.Cu\" \"B.Cu\") (net \"/CC1_PC\") (uuid \"217c08ee-b809-4051-8e14-8c6b01e365a9\"))\n"
+  ],
+  "replaced_before": "\t(segment (start 59.762500 60.409330) (end 63.552220 53.723540) (width 0.200000) (layer \"In2.Cu\") (net \"/CC1_PC\") (uuid \"0af37bd8-f2ce-467f-b1a6-2d469711df63\"))\n",
+  "replaced_after": "\t(segment (start 61.410000 56.305000) (end 63.552220 53.723540) (width 0.200000) (layer \"In2.Cu\") (net \"/CC1_PC\") (uuid \"0af37bd8-f2ce-467f-b1a6-2d469711df63\"))\n"
+}

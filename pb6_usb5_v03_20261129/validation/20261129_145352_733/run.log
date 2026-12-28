@@ -1,0 +1,9 @@
+﻿2026-11-29 14:53:52.900 +09:00 | Manifest PASS
+2026-11-29 14:53:52.939 +09:00 | BOM and 19 footprint files PASS (existence only)
+2026-11-29 14:53:52.946 +09:00 | START kicad_version
+2026-11-29 14:53:53.981 +09:00 | kicad_version exit=0
+2026-11-29 14:53:53.981 +09:00 | START erc
+2026-11-29 14:53:57.016 +09:00 | erc exit=0
+2026-11-29 14:53:57.016 +09:00 | START verify_erc
+2026-11-29 14:53:58.033 +09:00 | verify_erc exit=0
+2026-11-29 14:53:58.065 +09:00 | FAIL: 別のプロセスで使用されているため、プロセスはファイル 'C:\Dropbox\my\circuit\pps_board\pb6_usb5_v03_20261129\validation\20261129_145352_733\run.log' にアクセスできません。

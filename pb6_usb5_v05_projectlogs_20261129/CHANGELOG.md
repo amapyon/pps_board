@@ -1,0 +1,9 @@
+# v05 — 2026-11-29
+- Delete J504; add direct PC_VBUS 5V I/O as J502 pin23, beside GND pin22.
+- Both GPIO headers 1x23; retain DNP THT policy and all existing pin assignments.
+- No new source selection or reverse-feed circuit. J2 must be physically unplugged during external power input.
+- Retain v03/v04 records and v04 electrical gates; update verification. Fabrication/power-up HOLD.
+
+## v05 projectlogs revision
+
+- Change only validation log destination to project-root logs/validation; preserve unique per-run directories and existing file-lock retries. No circuit, BOM, pin mapping or validation criteria changes. Original v05 ZIP retained. Windows execution not tested.

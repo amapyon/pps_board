@@ -1,0 +1,15 @@
+{
+  "baseline_archive_sha256": "935f4048495412886ed4a253d69ac6bc85ba994be54f63557eda137cad74f3cb",
+  "baseline_pcb_sha256": "305d1870bba83488dafd46880266524a664109e12b065f72e5f7788196a7d394",
+  "baseline_filled_pcb_sha256": "fa900b179e73ecb91036b0a740206af5a6cdc25d26602d54e0b23a6b5e9822be",
+  "review_archive_sha256": "2108becdb332a19d5c0151d5570d4624b93e7fd4e192c2eca2068e15b4fa42f9",
+  "candidate_pcb_sha256": "e13b98f4e1a5505ca3154a0549a707ab4dc48849bb373ef68b94a83fd147fe8a",
+  "added_segments": 1,
+  "added_vias": 0,
+  "added_zones": 0,
+  "board_size_mm": [
+    20.32,
+    81.28
+  ],
+  "fabrication": "HOLD"
+}

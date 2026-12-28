@@ -1,0 +1,4 @@
+Net,Layer,Width_mm,X1,Y1,X2,Y2,Length_mm,Purpose
+/3V3,B.Cu,0.5,51.27,60.16,52,61.55,1.570032,3V3 south detour
+/3V3,B.Cu,0.5,52,61.55,55.7,63.6,4.229953,3V3 south detour
+/3V3,B.Cu,0.5,55.7,63.6,61.35933,62.525,5.760524,3V3 south detour

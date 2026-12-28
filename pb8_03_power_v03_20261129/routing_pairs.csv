@@ -1,0 +1,2 @@
+From,To,Net,Layer,Nominal_width_mm,Status
+"SW201.2 (55.625,80.5)","SW201.2 (55.625,86.5)",/GND,F,0.25,CANDIDATE; KiCad validation pending

@@ -1,0 +1,14 @@
+{
+  "baseline_archive_sha256": "8643a2a1b755ec5a25cd0ceea173448caef169c06522b5b2c9cf85b792e7dc86",
+  "baseline_pcb_sha256": "045773527cdee665a7f24b7b7d897b12f6f8dfc05cce95d7b6e687974536b3c9",
+  "baseline_filled_pcb_sha256": "68b5a555f93db2422f67bcf315ca4fb8683dd717024b44dc8ac6ca681bfffdfb",
+  "candidate_pcb_sha256": "4d78a197b5999e229b1351a82dc194d7356db758c4bffc2d03dc48e3c8de47d1",
+  "removed_segments": 1,
+  "removed_vias": 1,
+  "added_segments": 10,
+  "added_vias": 1,
+  "segments": 242,
+  "vias": 67,
+  "copper_layers": 4,
+  "fabrication": "HOLD"
+}

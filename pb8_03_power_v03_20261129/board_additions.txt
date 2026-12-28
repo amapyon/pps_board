@@ -1,0 +1,1 @@
+	(segment (start 55.625000 80.500000) (end 55.625000 86.500000) (width 0.250000) (layer "F.Cu") (net "/GND") (uuid "9881a93f-129e-43dd-a7ea-4b9233904dbd"))

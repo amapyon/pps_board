@@ -1,0 +1,83 @@
+{
+  "removed": [
+    "5986ee88-db66-4b69-b430-3e6109f361be",
+    "425cdced-02e5-415c-b9f2-c0848185a47d",
+    "f4ce24bd-1fc4-434d-9068-7cc48e08f3ec"
+  ],
+  "routes": [
+    [
+      "/3V3",
+      "B",
+      0.5,
+      [
+        51.27,
+        60.16
+      ],
+      [
+        52,
+        61.55
+      ],
+      "3V3 south detour"
+    ],
+    [
+      "/3V3",
+      "B",
+      0.5,
+      [
+        52,
+        61.55
+      ],
+      [
+        55.7,
+        63.6
+      ],
+      "3V3 south detour"
+    ],
+    [
+      "/3V3",
+      "B",
+      0.5,
+      [
+        55.7,
+        63.6
+      ],
+      [
+        61.35933,
+        62.525
+      ],
+      "3V3 south detour"
+    ]
+  ],
+  "vias": [],
+  "model_areas_before": [
+    978.9248376200012,
+    144.86312995581883,
+    3.8598534538453406,
+    1.8095079086545995,
+    1.5623019945977532
+  ],
+  "model_areas_after": [
+    1122.2720490841064,
+    3.8598534538453406,
+    1.8095079086545995,
+    1.5623019945977532
+  ],
+  "cc_clearance": 1.5805381504564382,
+  "geometry": {
+    "minimum_new_copper_separation_mm": 0.2623970699346808,
+    "minimum_new_joint_deg": 140.25587506951578,
+    "new_branch_length_mm": 11.560508937959892,
+    "old_branch_length_mm": 10.509468515360272,
+    "plane_model": {
+      "clearance_mm": 0.25,
+      "edge_clearance_mm": 0.4,
+      "minimum_width_mm": 0.2,
+      "main_region_threshold_mm2": 10,
+      "main_regions_before": 2,
+      "main_regions_after": 1,
+      "main_regions_joined_at_neck_mm": 0.6,
+      "main_regions_split_at_neck_mm": 0.7,
+      "limitations": "Approximate polygon offset / erosion / dilation model; ignores thermal / island removal and exact KiCad fill; small isolated regions present unchanged. KiCad authoritative."
+    }
+  }
+}

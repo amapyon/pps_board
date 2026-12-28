@@ -1,0 +1,39 @@
+{
+  "package": "pb8_02_placement_v03_20261129",
+  "source": "pb6_usb5_v09_logfix_20261129.zip",
+  "source_sha256": "bb24a4504e9f0033c644cdbdf9aa9d92bb99898da4b53b1843a32308574f48ac",
+  "files": [
+    {
+      "path": "Build-PB8-02.ps1",
+      "sha256": "ee1b463df1e329572907ba80f124bcade0ef0f59ecc9f8887f4c26edfd26d512"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "7c46cfe27104636a4b96f25806f257f624565746b3e9dc4c5f5d62964f092a41"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4b8d51e1f5270885227458640cd4db09d2c7f8cef3a38d51e8d8f21829ec0a0f"
+    },
+    {
+      "path": "place_pb8.py",
+      "sha256": "808f95379a46bf63cbcd50970b2b2fde9d7e29fbe3ceee591f0d5f90d0a01dde"
+    },
+    {
+      "path": "placement_comparison_preview.csv",
+      "sha256": "7c0cb9aa6a7fe0f6e36025d2699734f5a6a4856d5a4c602dd07bf4506f45af82"
+    },
+    {
+      "path": "placement_plan.json",
+      "sha256": "bfdd148ac4e6f43b1ef732fe3561821badd6f7630e488d0d38cf52e0e0796200"
+    },
+    {
+      "path": "placement_preview.svg",
+      "sha256": "ff22a46138943f47dd3de6076db2abdbca7dceb112a809e5b12f7bce66e918cb"
+    },
+    {
+      "path": "test_placement.py",
+      "sha256": "fa83e63caaf251adcb22194532177b6e03878207537f7f9b3337c10e6977a129"
+    }
+  ]
+}

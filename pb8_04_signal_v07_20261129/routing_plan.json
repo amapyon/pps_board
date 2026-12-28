@@ -1,0 +1,170 @@
+{
+  "routes": [
+    [
+      "/3V3",
+      "F",
+      0.35,
+      [
+        60.45,
+        62.0
+      ],
+      [
+        61.35933,
+        62.525
+      ],
+      "C202.1 power fanout"
+    ],
+    [
+      "/3V3",
+      "F",
+      0.35,
+      [
+        63.025,
+        80.25
+      ],
+      [
+        64.47389,
+        80.63823
+      ],
+      "C205.1 power fanout"
+    ],
+    [
+      "/3V3",
+      "I",
+      0.5,
+      [
+        61.35933,
+        62.525
+      ],
+      [
+        53.1,
+        61.3
+      ],
+      "3V3 header branch"
+    ],
+    [
+      "/3V3",
+      "I",
+      0.5,
+      [
+        53.1,
+        61.3
+      ],
+      [
+        51.27,
+        60.16
+      ],
+      "3V3 header branch"
+    ],
+    [
+      "/3V3",
+      "I",
+      0.5,
+      [
+        61.35933,
+        62.525
+      ],
+      [
+        64.0,
+        62.6
+      ],
+      "3V3 MCU branch"
+    ],
+    [
+      "/3V3",
+      "I",
+      0.5,
+      [
+        64.0,
+        62.6
+      ],
+      [
+        64.4,
+        63.4
+      ],
+      "3V3 MCU branch"
+    ],
+    [
+      "/3V3",
+      "I",
+      0.5,
+      [
+        64.4,
+        63.4
+      ],
+      [
+        64.47389,
+        80.63823
+      ],
+      "3V3 MCU branch"
+    ],
+    [
+      "/CC2_PC_RD",
+      "F",
+      0.2,
+      [
+        56.5,
+        61.2875
+      ],
+      [
+        54.5,
+        63.175
+      ],
+      "F308.2 -> R304.1"
+    ]
+  ],
+  "vias": [
+    [
+      "/3V3",
+      [
+        61.35933,
+        62.525
+      ],
+      0.65,
+      0.3
+    ],
+    [
+      "/3V3",
+      [
+        64.47389,
+        80.63823
+      ],
+      0.65,
+      0.3
+    ]
+  ],
+  "results": [
+    [
+      "F308.2",
+      "R304.1",
+      "/CC2_PC_RD",
+      "F",
+      0.2,
+      "CONNECTED"
+    ]
+  ],
+  "removed": [
+    "(segment (start 60.450000 62.000000) (end 58.900000 60.800000) (width 0.250000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"c4b51c53-a0e9-4883-ba44-d82ddbfbcb76\"))",
+    "(segment (start 58.900000 60.800000) (end 57.700000 61.000000) (width 0.250000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"36c97852-4da4-408b-b570-683205650738\"))",
+    "(segment (start 57.700000 61.000000) (end 57.100000 62.200000) (width 0.250000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"eac2d3e5-b786-48a8-bdc7-011f22a7a437\"))",
+    "(segment (start 57.100000 62.200000) (end 53.800000 62.100000) (width 0.250000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"dcf15c51-883d-47cd-95e1-46f9162326ef\"))",
+    "(segment (start 53.800000 62.100000) (end 51.270000 60.160000) (width 0.250000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"b920a2eb-7273-40d4-8b67-6d9cd716096f\"))",
+    "(segment (start 60.450000 62.000000) (end 58.900000 60.700000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"d9f0e523-00cd-411d-a10e-080ebfe62562\"))",
+    "(segment (start 58.900000 60.700000) (end 57.700000 61.000000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"83859a12-1f5d-4330-8926-eb6b6954998b\"))",
+    "(segment (start 57.700000 61.000000) (end 57.500000 62.900000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"ab003d92-89e0-4e60-ae95-3b9e016e252b\"))",
+    "(segment (start 57.500000 62.900000) (end 57.600000 66.500000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"5ddc5d57-aa5e-40da-882d-acc79bbac4c7\"))",
+    "(segment (start 57.600000 66.500000) (end 60.600000 68.600000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"88952d45-8577-4450-840f-b57ad5f58810\"))",
+    "(segment (start 60.600000 68.600000) (end 62.800000 68.700000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"9a69791e-8ad8-42c3-b83a-255546b3974e\"))",
+    "(segment (start 62.800000 68.700000) (end 64.900000 71.100000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"c46eba08-1088-4922-a6ce-5e2ded353c57\"))",
+    "(segment (start 64.900000 71.100000) (end 64.800000 79.200000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"112e4e50-0ccd-45b9-92a9-7b8d6deccade\"))",
+    "(segment (start 64.800000 79.200000) (end 63.025000 80.250000) (width 0.350000) (layer \"F.Cu\") (net \"/3V3\") (uuid \"cf27a1fb-7dcd-49df-97f1-fe8f2b7d3ae1\"))"
+  ],
+  "layer_key": {
+    "F": "F.Cu",
+    "I": "In2.Cu"
+  },
+  "unresolved": [
+    "USB top-only endpoint searches failed after moving 3V3 distribution; no USB independent trial routes included",
+    "USB differential impedance, current and thermal qualification remain pending"
+  ]
+}

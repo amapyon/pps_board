@@ -1,0 +1,27 @@
+{
+  "package": "pb8_02_placement_v02_20261129",
+  "source": "pb6_usb5_v09_logfix_20261129.zip",
+  "source_sha256": "bb24a4504e9f0033c644cdbdf9aa9d92bb99898da4b53b1843a32308574f48ac",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c561bf96a456d3e25720f7770f3f0d03efb3a8a7425073dfdb9853593f8c9637"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "c8ab2db6462ac888de1d1f23cbf46fc1e41c63de77da126546a78900caf7f35e"
+    },
+    {
+      "path": "Build-PB8-02.ps1",
+      "sha256": "42742f25c20a8898191eff04bc32b0b588814fdac21aa1cc86ed95d458686fbf"
+    },
+    {
+      "path": "place_pb8.py",
+      "sha256": "77a728680b444d2a9fb8a86330cb1de4a7777efbc2ab9374567407f707d0ba1b"
+    },
+    {
+      "path": "test_placement.py",
+      "sha256": "413df3891c76ba86f87f2a86e9311d1ea1979070504a884e7f9573c932b81f79"
+    }
+  ]
+}

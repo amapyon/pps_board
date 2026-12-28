@@ -1,0 +1,117 @@
+ERC report (2026-11-29T02:57:32, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 81.28 mm): Label 'GPIO_PA15'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 83.82 mm): Label 'GPIO_PA16'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 86.36 mm): Label 'GPIO_PA17'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 88.90 mm): Label 'GPIO_PA18'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 91.44 mm): Label 'GPIO_PA19'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 93.98 mm): Label 'GPIO_PA20'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 96.52 mm): Label 'GPIO_PA21_RST'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 99.06 mm): Label 'GPIO_PA22'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 101.60 mm): Label 'GPIO_PA23'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 109.22 mm): Label 'GPIO_PA2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 111.76 mm): Label 'GPIO_PA3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 114.30 mm): Label 'GPIO_PA4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 116.84 mm): Label 'GPIO_PA5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 119.38 mm): Label 'GPIO_PA6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 121.92 mm): Label 'GPIO_PA7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 124.46 mm): Label 'GPIO_PC6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 127.00 mm): Label 'GPIO_PC7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 129.54 mm): Label 'GPIO_PB0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 132.08 mm): Label 'GPIO_PB1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 134.62 mm): Label 'GPIO_PB2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 137.16 mm): Label 'GPIO_PB3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(411.48 mm, 139.70 mm): Label 'GPIO_PB4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 81.28 mm): Label 'GPIO_PB5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 83.82 mm): Label 'GPIO_PB6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 86.36 mm): Label 'GPIO_PB7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 88.90 mm): Label 'GPIO_PB8'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 91.44 mm): Label 'GPIO_PB9'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 93.98 mm): Label 'GPIO_PB10'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 96.52 mm): Label 'GPIO_PB11'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 106.68 mm): Label 'GPIO_PB12'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 119.38 mm): Label 'GPIO_PA8'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 121.92 mm): Label 'GPIO_PA9'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 129.54 mm): Label 'GPIO_PA12'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 132.08 mm): Label 'GPIO_PA13'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(492.76 mm, 134.62 mm): Label 'GPIO_PA14'
+
+ ** ERC messages: 35  Errors 0  Warnings 35
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
