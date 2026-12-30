@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-29T03:33:37",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "pb6_v15_noise_20261229.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 145.25
+                    },
+                    "uuid": "c5f3efb2-400e-469f-aa00-835a0b5b3480"
+                },
+                {
+                    "description": "Segment of J501 on F.Silkscreen",
+                    "pos": {
+                        "x": 49.89,
+                        "y": 56.24
+                    },
+                    "uuid": "5d2cc2c7-c6ac-4c08-bb0f-6cf3f8c852cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 145.25
+                    },
+                    "uuid": "c5f3efb2-400e-469f-aa00-835a0b5b3480"
+                },
+                {
+                    "description": "Segment of J501 on F.Silkscreen",
+                    "pos": {
+                        "x": 49.89,
+                        "y": 58.89
+                    },
+                    "uuid": "a796d3d2-d177-4077-b17b-d97963f0d360"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 145.25
+                    },
+                    "uuid": "c5f3efb2-400e-469f-aa00-835a0b5b3480"
+                },
+                {
+                    "description": "Segment of J501 on F.Silkscreen",
+                    "pos": {
+                        "x": 49.89,
+                        "y": 114.88
+                    },
+                    "uuid": "e7a41c18-cfb4-4788-9aaf-44da82e0055d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 70.32,
+                        "y": 50.0
+                    },
+                    "uuid": "9ee30a32-bdf5-4848-9a11-88e59275cd64"
+                },
+                {
+                    "description": "Segment of J502 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.67,
+                        "y": 58.89
+                    },
+                    "uuid": "c98a89bf-1681-4280-bdcf-bc312112b32e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 70.32,
+                        "y": 50.0
+                    },
+                    "uuid": "9ee30a32-bdf5-4848-9a11-88e59275cd64"
+                },
+                {
+                    "description": "Segment of J502 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.67,
+                        "y": 114.88
+                    },
+                    "uuid": "5a67792b-a1bf-400c-9101-b58be766be32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        }
+    ]
+}

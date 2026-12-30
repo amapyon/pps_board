@@ -1,0 +1,43 @@
+﻿Ref,Value,Footprint_candidate,LCSC,Mount,Status
+F201,SMD0603-035/06N,Fuse:Fuse_0603_1608Metric,C2687876,JLCPCB SMT,BORN 350mA hold; 750mA trip; 6V max; 35A max fault; R1max 1ohm; 100ms max at 8A; footprint candidate and thermal/fault coordination TBD
+F202,SMD0805-050-16V,Fuse:Fuse_0805_2012Metric,C2833485,JLCPCB SMT,TECHFUSE 500mA hold; 1A trip; 16V max; 0.15-0.85ohm; J2 5V to J502 pin2
+U201,XC6227C331MR-G,Package_TO_SOT_SMD:SOT-23-5,C216640,JLCPCB SMT,Review candidate 3.3V 700mA; 1.7-6V operating; reverse current protection; CE external pullup; thermal and transient verification required
+C202,4.7uF / 25V X5R,Capacitor_SMD:C_0805_2012Metric,C1779,JLCPCB SMT,XC6227 3.3V requires effective output capacitance >=2.2uF; DC bias/temperature verify
+C201,10uF / 25V X5R,Capacitor_SMD:C_0805_2012Metric,C15850,JLCPCB SMT,LDO input and 5V hot-plug damping; USB sink bulk limit 10uF; effective capacitance at 5V bias TBD
+SW201,TS-1088-AR02016 / RESET / NO,PPSBoard:SW_XUNPU_TS-1088-xR020,C720477,JLCPCB SMT,RESET shorts CE to GND; R201 pullup enables when open; reset discharge and restart TBD; XUNPU SPST-NO 3.9x3.0x2.0mm 160gf; JLCPCB Basic (2026-12-29); KiCad standard footprint (2 pads); continuity and PCBA review required
+C204,10uF / 25V X5R,Capacitor_SMD:C_0805_2012Metric,C15850,JLCPCB SMT,MCU local bulk; count once in integrated design
+C205,100nF / 16V X7R,Capacitor_SMD:C_0603_1608Metric,C14663,JLCPCB SMT,MCU VDD local; count once
+U101,CH32X035C8T6,Package_QFP:LQFP-48_7x7mm_P0.5mm,C29779902,JLCPCB SMT,LQFP48 candidate; physical pad review and user approval pending
+J1,USB4105-GF-A / PD,PPSBoard:USB_C_GCT_USB4105_GF_A_GND105_Review,C3020560,JLCPCB SMT,connector candidate; J1 D+/D-/SBU NC; shell GND
+J2,USB4105-GF-A / PC,PPSBoard:USB_C_GCT_USB4105_GF_A_GND105_Review,C3020560,JLCPCB SMT,connector candidate; both orientations tied at connector; shell GND
+R301,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,C23186,JLCPCB SMT,Rd candidate; verify effective termination with MCU powered/unpowered
+Q301,BSS138DW-7-F,Package_TO_SOT_SMD:SOT-363_SC-70-6,C154900,JLCPCB SMT,dual N-MOSFET 50V; series blocking on J1 CC1/CC2; drain = J1 side; source = MCU side; gate = 3V3; verify PD on hardware
+R302,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,C23186,JLCPCB SMT,Rd candidate; verify effective termination with MCU powered/unpowered
+R303,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,C23186,JLCPCB SMT,Rd candidate; verify effective termination with MCU powered/unpowered
+R304,5.1k / 1%,Resistor_SMD:R_0603_1608Metric,C23186,JLCPCB SMT,Rd candidate; verify effective termination with MCU powered/unpowered
+R311,4.7k / BOOT,PPSBoard:R_0603_1608Metric_R311,C23162,JLCPCB SMT,candidate based on reference board
+SW301,TS-1088-AR02016 / BOOT / NO,PPSBoard:SW_XUNPU_TS-1088-xR020,C720477,JLCPCB SMT,hold for power-on ISP; verify WCH bootloader; XUNPU SPST-NO 3.9x3.0x2.0mm 160gf; JLCPCB Basic (2026-12-29); KiCad standard footprint (2 pads); continuity and PCBA review required
+J301,SDI,PPSBoard:PinHeader_1x04_P2.54mm_Vertical_J301,,DNP,header 1x4 (3V3 DCK DIO GND); do not power from 3V3 and USB at once
+D301,CDSOD323-T05LC-ES,Diode_SMD:D_SOD-323,C41409315,JLCPCB SMT,USB ESD; 5V bidirectional; 0.8pF typ; clamp 8.5V (LCSC listing); does not protect against CC short to 20V VBUS
+D302,CDSOD323-T05LC-ES,Diode_SMD:D_SOD-323,C41409315,JLCPCB SMT,USB ESD; 5V bidirectional; 0.8pF typ; clamp 8.5V (LCSC listing); does not protect against CC short to 20V VBUS
+D303,CDSOD323-T24C,Diode_SMD:D_SOD-323,C5187136,JLCPCB SMT,CC ESD; 24V bidirectional; 1pF max; stays off at 20V so a CC short to VBUS does not conduct through it
+D304,CDSOD323-T24C,Diode_SMD:D_SOD-323,C5187136,JLCPCB SMT,CC ESD; 24V bidirectional; 1pF max; stays off at 20V so a CC short to VBUS does not conduct through it
+R401,10mR / 2W / 1%,Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,C105366,JLCPCB SMT,FMF25FPJR010-LH candidate; Kelvin from resistor pads; 3A target only
+R406,10R / 1%,Resistor_SMD:R_0603_1608Metric,C22859,JLCPCB SMT,Matched series input filter; Kelvin routing
+R407,10R / 1%,Resistor_SMD:R_0603_1608Metric,C22859,JLCPCB SMT,Matched series input filter; Kelvin routing
+C402,100nF / 50V,Capacitor_SMD:C_0603_1608Metric,C14663,JLCPCB SMT,"Differential filter, X7R; verify leakage and effective capacitance"
+U401,INA226AIDGSR,Package_SO:TSSOP-10_3x3mm_P0.5mm,C49851,JLCPCB SMT,0x40; bus sense tied to I_OUT; common-mode 0-20V target
+C401,100nF / 16V,Capacitor_SMD:C_0603_1608Metric,C14663,JLCPCB SMT,Place close to VS/GND
+R408,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,C23162,JLCPCB SMT,3.3V pull-up; external pins must not drive high when board off
+R409,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,C23162,JLCPCB SMT,3.3V pull-up; external pins must not drive high when board off
+R410,4.7k / 1%,Resistor_SMD:R_0603_1608Metric,C23162,JLCPCB SMT,3.3V pull-up; external pins must not drive high when board off
+R411,100k / 1%,Resistor_SMD:R_0603_1608Metric,C25803,JLCPCB SMT,FIT candidate; user declined dedicated ADC backfeed protection; off-state rating unresolved
+R412,12k / 1%,Resistor_SMD:R_0603_1608Metric,C22790,JLCPCB SMT,Divider bottom; 100k/12k nominal divider; off-state rating unresolved
+C403,10nF / 16V,Capacitor_SMD:C_0603_1608Metric,C57112,JLCPCB SMT,ADC RC filter; sampling time TBD
+J501,PORT A / 24,Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical,,DNP,DNP THT; 21 GPIO + 3V3 out + 2 GND; PA21 option bytes TBD; signal only; power current is on J401
+J502,PORT B/C / 24,Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical,,DNP,DNP THT; pin2 5V I/O through F202 (500mA) from PC_VBUS; external input only with J2 physically unplugged; I2C and ALERT shared; 3V3 logic; no drive when board off; pin9 and pin23 3V3; PD_VBUS moved to J401
+R201,10k / CE pullup,Resistor_SMD:R_0603_1608Metric,C25804,JLCPCB SMT,CE pullup; SW201 shorts CE to GND; 0.5mA at 5V during reset
+J401,DB128V-5.08-4P-GN-S,PPSBoard:TerminalBlock_DORABO_DB128V-5.08-4P_1x04_P5.08mm_Horizontal_Rev,C2915641,HAND,"Screw terminal candidate C2915641, 300V 16A catalog rating; footprint from maker drawing T0-1 (hole 1.6mm; body 20.32x10.2x14mm); wire jumper 1-2 = measure board output; open 1-2 before applying external source to I_IN; 3A target only"
+C301,10uF / 50V X5R,Capacitor_SMD:C_1206_3216Metric,C13585,JLCPCB SMT,J1 VBUS local bulk; keep total VBUS capacitance 1-10uF; effective capacitance at 20V bias TBD
+C302,330pF / 50V C0G,Capacitor_SMD:C_0603_1608Metric,C1664,JLCPCB SMT,CC1 receiver capacitance for BMC noise filtering; 330pF C0G 5%; USB PD cReceiver 200-600pF; verify PD on hardware
+C303,330pF / 50V C0G,Capacitor_SMD:C_0603_1608Metric,C1664,JLCPCB SMT,CC2 receiver capacitance for BMC noise filtering; 330pF C0G 5%; USB PD cReceiver 200-600pF; verify PD on hardware
